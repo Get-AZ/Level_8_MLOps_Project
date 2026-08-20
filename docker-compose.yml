@@ -1,0 +1,18 @@
+services:
+
+  mlops-api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+
+    container_name: level8-mlops-api
+
+    ports:
+      - "8000:8000"
+
+    environment:
+      PROJECT_NAME: Level_8_MLOps_Project
+      PYTHONUNBUFFERED: "1"
+      MLFLOW_TRACKING_URI: file:./mlruns
+
+    restart: unless-stopped

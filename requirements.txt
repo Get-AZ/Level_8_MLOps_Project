@@ -1,0 +1,16 @@
+# Level 8 — MLOps
+# Production Python Dependencies
+
+pandas==2.2.3
+numpy==2.0.2
+scikit-learn==1.6.1
+
+fastapi==0.141.1
+uvicorn==0.52.3
+flask==3.1.3
+pydantic==2.13.4
+
+mlflow==3.15.1
+dvc==3.67.1
+
+pytest==8.4.2

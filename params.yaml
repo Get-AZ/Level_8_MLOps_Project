@@ -1,0 +1,11 @@
+# Level 8 — MLOps
+# Reproducible Model Parameters
+
+model:
+  name: production_classifier
+  random_state: 42
+
+training:
+  test_size: 0.20
+  validation_size: 0.20
+  random_state: 42

@@ -1,0 +1,12 @@
+stages:
+
+  train:
+    cmd: python -m src.pipelines.train
+    deps:
+      - src/
+      - data/processed/
+    params:
+      - model
+      - training
+    outs:
+      - models/

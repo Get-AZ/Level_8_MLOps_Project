@@ -1,0 +1,8 @@
+name: Level_8_MLOps_Project
+
+python_env: requirements.txt
+
+entry_points:
+
+  train:
+    command: python -m src.pipelines.train
