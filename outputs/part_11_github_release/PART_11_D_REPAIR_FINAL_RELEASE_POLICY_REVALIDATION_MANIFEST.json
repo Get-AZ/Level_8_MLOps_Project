@@ -1,0 +1,126 @@
+{
+  "phase": "PART 11-D-REPAIR",
+  "timestamp": "20260824_044712",
+  "project_root": "/content/drive/MyDrive/Colab Notebooks/ML my Projects/Level_8_MLOps_Project",
+  "branch": "main",
+  "head": "dde358f6ed704738b58cc6b7c47c474037c6b522",
+  "remote": "origin\tgit@github.com:Get-AZ/Level_8_MLOps_Project.git (fetch)\norigin\tgit@github.com:Get-AZ/Level_8_MLOps_Project.git (push)",
+  "controls": {
+    "git_add": false,
+    "git_commit": false,
+    "git_push": false,
+    "git_pull": false,
+    "git_reset": false,
+    "git_checkout": false,
+    "file_deletion": false,
+    "file_restoration": false,
+    "model_modification": false,
+    "dataset_modification": false,
+    "dvc_data_modification": false,
+    "mlflow_registry_modification": false
+  },
+  "gitignore": {
+    "original_sha256": "94a82717b6434e996e2d506665fb8f7d3a00e39650e3f327418e338a1f0bf3e5",
+    "corrected_sha256": "f726b0bece8732590fe4ad5199905405eda6d7564891cdb0fa083d3f418d8076",
+    "final_sha256": "f726b0bece8732590fe4ad5199905405eda6d7564891cdb0fa083d3f418d8076",
+    "production_directory_visible": true,
+    "production_artifacts_visible": {
+      "models/production_classifier/model.skops": false,
+      "models/production_classifier/MLmodel": false,
+      "models/production_classifier/conda.yaml": false,
+      "models/production_classifier/requirements.txt": false,
+      "models/production_classifier/python_env.yaml": false,
+      "models/production_classifier/training_metadata.json": false
+    },
+    "dataset_ignored": true,
+    "dvc_pointer_visible": false,
+    "mlflow_tracking_ignored": true,
+    "recovery_archive_ignored": true,
+    "validation_visible": true
+  },
+  "production_artifacts": {
+    "models/production_classifier/model.skops": {
+      "size_bytes": 251449,
+      "mtime": "2026-08-23T05:28:50",
+      "sha256": "bef31cf5de9ab811d0482764da0c232cbd0fced4a18d8e0fe64c6800583582f4",
+      "expected_sha256": "bef31cf5de9ab811d0482764da0c232cbd0fced4a18d8e0fe64c6800583582f4"
+    },
+    "models/production_classifier/MLmodel": {
+      "size_bytes": 598,
+      "mtime": "2026-08-23T05:28:50",
+      "sha256": "8f2074a2e9ffd8bae340f3391522ea391afdda6f4e0c846d44118400bc92866d",
+      "expected_sha256": "8f2074a2e9ffd8bae340f3391522ea391afdda6f4e0c846d44118400bc92866d"
+    },
+    "models/production_classifier/conda.yaml": {
+      "size_bytes": 262,
+      "mtime": "2026-08-23T05:29:14",
+      "sha256": "9713e624cd58e7b3b2032bc3c0923d186da712f7edad4428a89ada32d69860f7",
+      "expected_sha256": "9713e624cd58e7b3b2032bc3c0923d186da712f7edad4428a89ada32d69860f7"
+    },
+    "models/production_classifier/requirements.txt": {
+      "size_bytes": 132,
+      "mtime": "2026-08-23T05:29:14",
+      "sha256": "e9e9c63afe1bf9da895befc81dfb082825e3cc7202e627a2fdace29f1cd29e03",
+      "expected_sha256": "e9e9c63afe1bf9da895befc81dfb082825e3cc7202e627a2fdace29f1cd29e03"
+    },
+    "models/production_classifier/python_env.yaml": {
+      "size_bytes": 123,
+      "mtime": "2026-08-23T05:29:14",
+      "sha256": "2284be3a84ef9bbfcbe7d34d79a1133ef946999251c76be159ed150acef34572",
+      "expected_sha256": "2284be3a84ef9bbfcbe7d34d79a1133ef946999251c76be159ed150acef34572"
+    },
+    "models/production_classifier/training_metadata.json": {
+      "size_bytes": 899,
+      "mtime": "2026-08-23T05:29:31",
+      "sha256": "32485fb6adfc5c5db3abe895de550f9db98f294f90847f24008039c2122314bb",
+      "expected_sha256": "32485fb6adfc5c5db3abe895de550f9db98f294f90847f24008039c2122314bb"
+    }
+  },
+  "dataset": {
+    "path": "data/processed/training_data.csv",
+    "sha256_before": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0",
+    "sha256_after": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0",
+    "sha256_baseline": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0",
+    "size_bytes": 3706094
+  },
+  "dvc_pointer": {
+    "path": "data/processed/training_data.csv.dvc",
+    "sha256": "686c381b4135ce5fbe3577740dab916512004d6fb209cbf24bacb7996d860439",
+    "size_bytes": 100,
+    "content_valid": true
+  },
+  "backup_scan": {
+    "pass": true,
+    "artifacts": []
+  },
+  "proposed_staging_manifest": [
+    ".dockerignore",
+    ".github/workflows/ci.yml",
+    "Dockerfile",
+    "api/app.py",
+    "app/",
+    "data/processed/training_data.csv.dvc",
+    "deployment/",
+    "dvc.lock",
+    ".gitignore",
+    "outputs/",
+    "requirements.txt",
+    "src/__init__.py",
+    "src/pipelines/__init__.py",
+    "src/pipelines/train.py",
+    "tests/model/test_dataset_integrity.py",
+    "tests/model/test_mlflow_production_alias.py",
+    "tests/model/test_production_model.py",
+    "tests/model/test_training_metadata.py",
+    "tests/test_flask_api.py"
+  ],
+  "protected_artifacts": [
+    "models/production_classifier/model.skops",
+    "models/production_classifier/MLmodel",
+    "models/production_classifier/conda.yaml",
+    "models/production_classifier/requirements.txt",
+    "models/production_classifier/python_env.yaml",
+    "models/production_classifier/training_metadata.json"
+  ],
+  "final_status": "NOT_READY_FOR_GIT_ADD"
+}

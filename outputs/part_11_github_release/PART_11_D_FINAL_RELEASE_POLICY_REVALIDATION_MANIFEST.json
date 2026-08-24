@@ -1,0 +1,232 @@
+{
+  "backup_scan": {
+    "artifacts": [],
+    "pass": true
+  },
+  "classification": {
+    "approve_for_staging": [
+      ".dockerignore",
+      ".github/workflows/ci.yml",
+      "Dockerfile",
+      "api/app.py",
+      "app/",
+      "data/processed/training_data.csv.dvc",
+      "deployment/",
+      "dvc.lock",
+      "gitignore",
+      "outputs/",
+      "requirements.txt",
+      "src/__init__.py",
+      "src/pipelines/__init__.py",
+      "src/pipelines/train.py",
+      "tests/model/test_dataset_integrity.py",
+      "tests/model/test_mlflow_production_alias.py",
+      "tests/model/test_production_model.py",
+      "tests/model/test_training_metadata.py",
+      "tests/test_flask_api.py"
+    ],
+    "ignore": [
+      "models/.gitkeep"
+    ],
+    "protected": [
+      "models/production_classifier/model.skops",
+      "models/production_classifier/MLmodel",
+      "models/production_classifier/conda.yaml",
+      "models/production_classifier/requirements.txt",
+      "models/production_classifier/python_env.yaml",
+      "models/production_classifier/training_metadata.json"
+    ],
+    "review": []
+  },
+  "controls": {
+    "dataset_modified": false,
+    "dvc_modified": false,
+    "file_deleted": false,
+    "file_restored": false,
+    "mlflow_registry_modified": false,
+    "model_modified": false
+  },
+  "dataset": {
+    "actual_sha256": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0",
+    "baseline_sha256": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0",
+    "exists": true,
+    "match": true,
+    "mtime": "2026-08-23T01:39:54",
+    "path": "/content/drive/MyDrive/Colab Notebooks/ML my Projects/Level_8_MLOps_Project/data/processed/training_data.csv",
+    "size_bytes": 3706094
+  },
+  "dvc_pointer": {
+    "exists": true,
+    "mtime": "2026-08-23T01:39:44",
+    "sha256": "686c381b4135ce5fbe3577740dab916512004d6fb209cbf24bacb7996d860439",
+    "size": 100
+  },
+  "final_status": "NOT_READY_FOR_GIT_ADD",
+  "git": {
+    "branch": "main",
+    "head": "dde358f6ed704738b58cc6b7c47c474037c6b522",
+    "remote": "origin\tgit@github.com:Get-AZ/Level_8_MLOps_Project.git (fetch)\norigin\tgit@github.com:Get-AZ/Level_8_MLOps_Project.git (push)"
+  },
+  "git_operations_executed": {
+    "add": false,
+    "checkout": false,
+    "commit": false,
+    "pull": false,
+    "push": false,
+    "reset": false
+  },
+  "git_status": [
+    "M .gitignore",
+    " M Dockerfile",
+    "D  models/.gitkeep",
+    " M requirements.txt",
+    "?? .dockerignore",
+    "?? .github/workflows/ci.yml",
+    "?? api/app.py",
+    "?? app/",
+    "?? data/processed/training_data.csv.dvc",
+    "?? deployment/",
+    "?? dvc.lock",
+    "?? outputs/",
+    "?? src/__init__.py",
+    "?? src/pipelines/__init__.py",
+    "?? src/pipelines/train.py",
+    "?? tests/model/test_dataset_integrity.py",
+    "?? tests/model/test_mlflow_production_alias.py",
+    "?? tests/model/test_production_model.py",
+    "?? tests/model/test_training_metadata.py",
+    "?? tests/test_flask_api.py"
+  ],
+  "gitignore": {
+    "backup": "/tmp/Level_8_MLOps_Project_gitignore_backup_11D_FINAL_20260824_042150.txt",
+    "corrected_sha256": "94a82717b6434e996e2d506665fb8f7d3a00e39650e3f327418e338a1f0bf3e5",
+    "original_sha256": "aa71bd3faf88357edf833a8903afe89ab93d120e3bdfc55e000fc9c0acdd0bbb"
+  },
+  "ignore_tests": {
+    "data/processed/training_data.csv": {
+      "ignored": true,
+      "rule": ".gitignore:97:data/processed/training_data.csv\tdata/processed/training_data.csv"
+    },
+    "data/processed/training_data.csv.dvc": {
+      "ignored": true,
+      "rule": ".gitignore:69:!data/processed/*.dvc\tdata/processed/training_data.csv.dvc"
+    },
+    "mlflow_tracking/": {
+      "ignored": true,
+      "rule": ".gitignore:93:mlflow_tracking/\tmlflow_tracking/"
+    },
+    "models/": {
+      "ignored": true,
+      "rule": ".gitignore:72:models/\tmodels/"
+    },
+    "models/production_classifier/": {
+      "ignored": true,
+      "rule": ".gitignore:72:models/\tmodels/production_classifier/"
+    },
+    "models/production_classifier/MLmodel": {
+      "ignored": true,
+      "rule": ".gitignore:72:models/\tmodels/production_classifier/MLmodel"
+    },
+    "models/production_classifier/conda.yaml": {
+      "ignored": true,
+      "rule": ".gitignore:72:models/\tmodels/production_classifier/conda.yaml"
+    },
+    "models/production_classifier/model.skops": {
+      "ignored": true,
+      "rule": ".gitignore:72:models/\tmodels/production_classifier/model.skops"
+    },
+    "models/production_classifier/python_env.yaml": {
+      "ignored": true,
+      "rule": ".gitignore:72:models/\tmodels/production_classifier/python_env.yaml"
+    },
+    "models/production_classifier/requirements.txt": {
+      "ignored": true,
+      "rule": ".gitignore:72:models/\tmodels/production_classifier/requirements.txt"
+    },
+    "models/production_classifier/training_metadata.json": {
+      "ignored": true,
+      "rule": ".gitignore:72:models/\tmodels/production_classifier/training_metadata.json"
+    },
+    "outputs/training_recovery_archive/": {
+      "ignored": true,
+      "rule": ".gitignore:95:outputs/training_recovery_archive/\toutputs/training_recovery_archive/"
+    },
+    "outputs/validation/": {
+      "ignored": false,
+      "rule": ""
+    }
+  },
+  "integrity": {
+    "models/production_classifier/MLmodel": {
+      "actual_sha256": "8f2074a2e9ffd8bae340f3391522ea391afdda6f4e0c846d44118400bc92866d",
+      "expected_sha256": "8f2074a2e9ffd8bae340f3391522ea391afdda6f4e0c846d44118400bc92866d",
+      "match": true,
+      "mtime": "2026-08-23T05:28:50",
+      "size_bytes": 598
+    },
+    "models/production_classifier/conda.yaml": {
+      "actual_sha256": "9713e624cd58e7b3b2032bc3c0923d186da712f7edad4428a89ada32d69860f7",
+      "expected_sha256": "9713e624cd58e7b3b2032bc3c0923d186da712f7edad4428a89ada32d69860f7",
+      "match": true,
+      "mtime": "2026-08-23T05:29:14",
+      "size_bytes": 262
+    },
+    "models/production_classifier/model.skops": {
+      "actual_sha256": "bef31cf5de9ab811d0482764da0c232cbd0fced4a18d8e0fe64c6800583582f4",
+      "expected_sha256": "bef31cf5de9ab811d0482764da0c232cbd0fced4a18d8e0fe64c6800583582f4",
+      "match": true,
+      "mtime": "2026-08-23T05:28:50",
+      "size_bytes": 251449
+    },
+    "models/production_classifier/python_env.yaml": {
+      "actual_sha256": "2284be3a84ef9bbfcbe7d34d79a1133ef946999251c76be159ed150acef34572",
+      "expected_sha256": "2284be3a84ef9bbfcbe7d34d79a1133ef946999251c76be159ed150acef34572",
+      "match": true,
+      "mtime": "2026-08-23T05:29:14",
+      "size_bytes": 123
+    },
+    "models/production_classifier/requirements.txt": {
+      "actual_sha256": "e9e9c63afe1bf9da895befc81dfb082825e3cc7202e627a2fdace29f1cd29e03",
+      "expected_sha256": "e9e9c63afe1bf9da895befc81dfb082825e3cc7202e627a2fdace29f1cd29e03",
+      "match": true,
+      "mtime": "2026-08-23T05:29:14",
+      "size_bytes": 132
+    },
+    "models/production_classifier/training_metadata.json": {
+      "actual_sha256": "32485fb6adfc5c5db3abe895de550f9db98f294f90847f24008039c2122314bb",
+      "expected_sha256": "32485fb6adfc5c5db3abe895de550f9db98f294f90847f24008039c2122314bb",
+      "match": true,
+      "mtime": "2026-08-23T05:29:31",
+      "size_bytes": 899
+    }
+  },
+  "manifest_sha256": "2eca3ccadff1f89d3a7098cf9a0efcc13ba944ff4b1e9d5d6321836b5c98eba9",
+  "mode": "CONTROLLED_MODIFICATION",
+  "phase": "PART 11-D",
+  "project_root": "/content/drive/MyDrive/Colab Notebooks/ML my Projects/Level_8_MLOps_Project",
+  "required_directories": {
+    ".github": true,
+    "api": true,
+    "app": true,
+    "data": true,
+    "deployment": true,
+    "src": true,
+    "tests": true
+  },
+  "required_files": {
+    ".dockerignore": true,
+    ".env.example": true,
+    ".github/workflows/ci.yml": true,
+    ".gitignore": true,
+    "Dockerfile": true,
+    "LICENSE": true,
+    "MLproject": true,
+    "README.md": true,
+    "docker-compose.yml": true,
+    "dvc.lock": true,
+    "dvc.yaml": true,
+    "params.yaml": true,
+    "requirements.txt": true
+  },
+  "title": "MASTER RELEASE POLICY CORRECTION & FINAL STAGING REVALIDATION"
+}

@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  train:
+    cmd: python -m src.pipelines.train
+    deps:
+    - path: data/processed/
+      hash: md5
+      md5: 5cef4534abd5b04410b0b8fee6d23d9a.dir
+      size: 3706194
+      nfiles: 3
+    - path: src/
+      hash: md5
+      md5: 08d4219177f64b85da43e015b854a3ff.dir
+      size: 77815
+      nfiles: 16
+    params:
+      params.yaml:
+        model:
+          name: production_classifier
+          random_state: 42
+        training:
+          test_size: 0.2
+          validation_size: 0.2
+          random_state: 42
+    outs:
+    - path: models/
+      hash: md5
+      md5: 8a21969ee7b72235d918a3b69182a447.dir
+      size: 253134
+      nfiles: 6

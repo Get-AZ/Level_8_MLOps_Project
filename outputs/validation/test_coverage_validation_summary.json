@@ -1,0 +1,34 @@
+{
+  "step": "9-A",
+  "status": "PASS",
+  "project_root": "/content/drive/MyDrive/Colab Notebooks/ML my Projects/Level_8_MLOps_Project",
+  "tests": {
+    "files": 5,
+    "collected": 39,
+    "passed": 39,
+    "failed": 0,
+    "success_rate_percent": 100.0
+  },
+  "production": {
+    "model": "models/production_classifier/model.skops",
+    "metadata": "models/production_classifier/training_metadata.json",
+    "dataset": "data/processed/training_data.csv",
+    "dataset_sha256": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0"
+  },
+  "coverage": {
+    "database": ".coverage",
+    "xml": "coverage.xml",
+    "lines_valid": 198,
+    "lines_covered": 38,
+    "coverage_percent": 19.19
+  },
+  "mlflow": {
+    "registered_model": "Level_8_Production_Classifier",
+    "alias": "production",
+    "version": "1",
+    "run_id": "8a8a0bdd22db4ed0a1afaf48187a03f8",
+    "run_status": "FINISHED",
+    "dataset_sha256": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0"
+  },
+  "release_readiness": "READY"
+}

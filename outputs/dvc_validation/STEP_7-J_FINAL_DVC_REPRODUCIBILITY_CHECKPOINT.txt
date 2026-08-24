@@ -1,0 +1,86 @@
+PASS — Project root exists
+ROOT → /content/drive/MyDrive/Colab Notebooks/ML my Projects/Level_8_MLOps_Project
+PASS — DVC executable available
+DVC → /usr/local/bin/dvc
+PASS — DVC version → 3.67.1
+PASS — MLproject
+PASS — dvc.yaml
+PASS — params.yaml
+PASS — requirements.txt
+PASS — src/__init__.py
+PASS — src/pipelines/__init__.py
+PASS — src/pipelines/train.py
+PASS — data/processed/training_data.csv
+PASS — data/processed/training_data.csv.dvc
+PASS — .dvc directory exists
+PASS — .dvc/config exists
+PASS — dvc.yaml parsed successfully
+PASS — train stage exists
+COMMAND → python -m src.pipelines.train
+PASS — DVC training command aligned
+PASS — dependency exists → src/
+PASS — dependency exists → data/processed/
+DVC DEPENDENCY COUNT → 2
+PASS — parameter section exists → model
+PASS — parameter section exists → training
+PARAMETER SECTIONS → ['model', 'training']
+[model]
+  name → production_classifier
+  random_state → 42
+[training]
+  test_size → 0.2
+  validation_size → 0.2
+  random_state → 42
+PASS — Python AST valid → src/pipelines/train.py
+PASS — main() entrypoint exists
+TRAIN.PY SHA256 → 537e96c29556328837d10602cc1c7e66013d54cd6c6a8f35c32d61d22772db55
+DATASET SHA256 → b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0
+DATASET SIZE → 3706094 bytes
+PASS — Processed dataset is non-empty
+PASS — DVC metadata contains one output
+DVC DATA PATH → training_data.csv
+DVC MD5 → 3c47f418bce06986c56bc57eb6fecacc
+DVC SIZE → 3706094
+PASS — DVC data path validated
+PASS — DVC recorded dataset size matches local file
+INFO — DVC cloud status unavailable because no remote may be configured
+PASS — dvc status executed successfully
+CURRENT DVC PIPELINE STATUS
+------------------------------------------------------------------------------
+train:
+	changed deps:
+		modified:           src
+		modified:           data/processed
+		new:                params.yaml
+	changed outs:
+		modified:           models
+PASS — DVC pipeline graph generated
++--------------------------------------+ 
+| data/processed/training_data.csv.dvc | 
++--------------------------------------+ 
+                    *                    
+                    *                    
+                    *                    
+                +-------+                
+                | train |                
+                +-------+
+MLPROJECT COMMAND → python -m src.pipelines.train
+PASS — MLproject and DVC commands aligned
+PASS — No dvc repro executed
+PASS — No dvc exp run executed
+PASS — No training command executed
+PASS — No dataset modification performed
+PASS — No model artifact generated
+PASS — Final checkpoint is read-only
+DVC VERSION → 3.67.1
+DVC PIPELINE → train
+TRAIN COMMAND → python -m src.pipelines.train
+DVC DEPENDENCIES → ['src/', 'data/processed/']
+DVC PARAMETERS → ['model', 'training']
+DVC OUTPUTS → ['models/']
+TRAINING SOURCE SHA256 → 537e96c29556328837d10602cc1c7e66013d54cd6c6a8f35c32d61d22772db55
+DATASET SHA256 → b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0
+DVC DATA MD5 → 3c47f418bce06986c56bc57eb6fecacc
+DVC DATA SIZE → 3706094
+PIPELINE EXECUTION → DEFERRED
+PASS — STEP 7-J FINAL DVC REPRODUCIBILITY CHECKPOINT

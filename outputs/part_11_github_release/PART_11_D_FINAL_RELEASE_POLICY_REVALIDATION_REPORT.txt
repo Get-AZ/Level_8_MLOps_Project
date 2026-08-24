@@ -1,0 +1,83 @@
+LEVEL 8 — MLOps Project
+PART 11 — GitHub Release & Production Repository Finalization
+PART 11-D — MASTER RELEASE POLICY CORRECTION & FINAL STAGING REVALIDATION
+
+==============================================================================
+FINAL STATUS → NOT_READY_FOR_GIT_ADD
+PROJECT ROOT → /content/drive/MyDrive/Colab Notebooks/ML my Projects/Level_8_MLOps_Project
+BRANCH → main
+HEAD → dde358f6ed704738b58cc6b7c47c474037c6b522
+
+PROTECTED PRODUCTION ARTIFACTS
+models/production_classifier/model.skops
+  EXPECTED → bef31cf5de9ab811d0482764da0c232cbd0fced4a18d8e0fe64c6800583582f4
+  ACTUAL   → bef31cf5de9ab811d0482764da0c232cbd0fced4a18d8e0fe64c6800583582f4
+  MATCH    → True
+models/production_classifier/MLmodel
+  EXPECTED → 8f2074a2e9ffd8bae340f3391522ea391afdda6f4e0c846d44118400bc92866d
+  ACTUAL   → 8f2074a2e9ffd8bae340f3391522ea391afdda6f4e0c846d44118400bc92866d
+  MATCH    → True
+models/production_classifier/conda.yaml
+  EXPECTED → 9713e624cd58e7b3b2032bc3c0923d186da712f7edad4428a89ada32d69860f7
+  ACTUAL   → 9713e624cd58e7b3b2032bc3c0923d186da712f7edad4428a89ada32d69860f7
+  MATCH    → True
+models/production_classifier/requirements.txt
+  EXPECTED → e9e9c63afe1bf9da895befc81dfb082825e3cc7202e627a2fdace29f1cd29e03
+  ACTUAL   → e9e9c63afe1bf9da895befc81dfb082825e3cc7202e627a2fdace29f1cd29e03
+  MATCH    → True
+models/production_classifier/python_env.yaml
+  EXPECTED → 2284be3a84ef9bbfcbe7d34d79a1133ef946999251c76be159ed150acef34572
+  ACTUAL   → 2284be3a84ef9bbfcbe7d34d79a1133ef946999251c76be159ed150acef34572
+  MATCH    → True
+models/production_classifier/training_metadata.json
+  EXPECTED → 32485fb6adfc5c5db3abe895de550f9db98f294f90847f24008039c2122314bb
+  ACTUAL   → 32485fb6adfc5c5db3abe895de550f9db98f294f90847f24008039c2122314bb
+  MATCH    → True
+
+DATASET
+PATH → /content/drive/MyDrive/Colab Notebooks/ML my Projects/Level_8_MLOps_Project/data/processed/training_data.csv
+SHA256 → b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0
+BASELINE → b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0
+UNCHANGED → True
+
+.GITIGNORE
+ORIGINAL SHA256 → aa71bd3faf88357edf833a8903afe89ab93d120e3bdfc55e000fc9c0acdd0bbb
+CORRECTED SHA256 → 94a82717b6434e996e2d506665fb8f7d3a00e39650e3f327418e338a1f0bf3e5
+
+PROPOSED STAGING
+STAGE → .dockerignore
+STAGE → .github/workflows/ci.yml
+STAGE → Dockerfile
+STAGE → api/app.py
+STAGE → app/
+STAGE → data/processed/training_data.csv.dvc
+STAGE → deployment/
+STAGE → dvc.lock
+STAGE → gitignore
+STAGE → outputs/
+STAGE → requirements.txt
+STAGE → src/__init__.py
+STAGE → src/pipelines/__init__.py
+STAGE → src/pipelines/train.py
+STAGE → tests/model/test_dataset_integrity.py
+STAGE → tests/model/test_mlflow_production_alias.py
+STAGE → tests/model/test_production_model.py
+STAGE → tests/model/test_training_metadata.py
+STAGE → tests/test_flask_api.py
+
+IGNORED
+IGNORE → models/.gitkeep
+
+CONTROL CHECK
+NO GIT ADD
+NO GIT COMMIT
+NO GIT PUSH
+NO GIT PULL
+NO GIT RESET
+NO GIT CHECKOUT
+NO FILE DELETION
+NO FILE RESTORATION
+NO MODEL MODIFICATION
+NO DATASET MODIFICATION
+NO DVC DATA MODIFICATION
+NO MLFLOW REGISTRY MODIFICATION

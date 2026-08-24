@@ -1,0 +1,28 @@
+{
+  "step": "9-A",
+  "status": "PASS",
+  "tests": {
+    "collected": 39,
+    "passed": 39,
+    "failed": 0,
+    "success_rate": 1.0
+  },
+  "coverage": {
+    "lines_valid": 198,
+    "lines_covered": 38,
+    "line_rate": 0.1919,
+    "coverage_percent": 19.19
+  },
+  "dataset": {
+    "path": "data/processed/training_data.csv",
+    "sha256": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0"
+  },
+  "mlflow": {
+    "registered_model": "Level_8_Production_Classifier",
+    "alias": "production",
+    "version": "1",
+    "run_id": "8a8a0bdd22db4ed0a1afaf48187a03f8",
+    "dataset_sha256": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0",
+    "run_status": "FINISHED"
+  }
+}

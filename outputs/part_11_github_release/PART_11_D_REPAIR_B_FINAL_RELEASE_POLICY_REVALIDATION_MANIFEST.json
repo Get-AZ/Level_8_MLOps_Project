@@ -1,0 +1,173 @@
+{
+  "project": "Level_8_MLOps_Project",
+  "phase": "PART 11-D-REPAIR-B",
+  "timestamp": "2026-08-24T04:58:10.082269",
+  "git": {
+    "branch": "main",
+    "head": "dde358f6ed704738b58cc6b7c47c474037c6b522",
+    "remote": "origin\tgit@github.com:Get-AZ/Level_8_MLOps_Project.git (fetch)\norigin\tgit@github.com:Get-AZ/Level_8_MLOps_Project.git (push)"
+  },
+  "controlled_mode": {
+    "git_add": false,
+    "git_commit": false,
+    "git_push": false,
+    "git_pull": false,
+    "git_reset": false,
+    "git_checkout": false,
+    "file_deletion": false,
+    "file_restoration": false,
+    "model_modification": false,
+    "dataset_modification": false,
+    "dvc_data_modification": false,
+    "mlflow_registry_modification": false
+  },
+  "gitignore": {
+    "original_sha256": "f726b0bece8732590fe4ad5199905405eda6d7564891cdb0fa083d3f418d8076",
+    "corrected_sha256": "ab446b4016d9ab01446ded75d9295f35558dba2c54b491bdd6e75b9463649b04",
+    "final_sha256": "ab446b4016d9ab01446ded75d9295f35558dba2c54b491bdd6e75b9463649b04",
+    "backup_path": "/tmp/Level_8_MLOps_Project_gitignore_backup_11D_REPAIR_B_20260824_045809.txt"
+  },
+  "production_integrity": {
+    "expected_hashes": {
+      "models/production_classifier/model.skops": "bef31cf5de9ab811d0482764da0c232cbd0fced4a18d8e0fe64c6800583582f4",
+      "models/production_classifier/MLmodel": "8f2074a2e9ffd8bae340f3391522ea391afdda6f4e0c846d44118400bc92866d",
+      "models/production_classifier/conda.yaml": "9713e624cd58e7b3b2032bc3c0923d186da712f7edad4428a89ada32d69860f7",
+      "models/production_classifier/requirements.txt": "e9e9c63afe1bf9da895befc81dfb082825e3cc7202e627a2fdace29f1cd29e03",
+      "models/production_classifier/python_env.yaml": "2284be3a84ef9bbfcbe7d34d79a1133ef946999251c76be159ed150acef34572",
+      "models/production_classifier/training_metadata.json": "32485fb6adfc5c5db3abe895de550f9db98f294f90847f24008039c2122314bb"
+    },
+    "actual_hashes": {
+      "models/production_classifier/model.skops": "bef31cf5de9ab811d0482764da0c232cbd0fced4a18d8e0fe64c6800583582f4",
+      "models/production_classifier/MLmodel": "8f2074a2e9ffd8bae340f3391522ea391afdda6f4e0c846d44118400bc92866d",
+      "models/production_classifier/conda.yaml": "9713e624cd58e7b3b2032bc3c0923d186da712f7edad4428a89ada32d69860f7",
+      "models/production_classifier/requirements.txt": "e9e9c63afe1bf9da895befc81dfb082825e3cc7202e627a2fdace29f1cd29e03",
+      "models/production_classifier/python_env.yaml": "2284be3a84ef9bbfcbe7d34d79a1133ef946999251c76be159ed150acef34572",
+      "models/production_classifier/training_metadata.json": "32485fb6adfc5c5db3abe895de550f9db98f294f90847f24008039c2122314bb"
+    },
+    "passed": true
+  },
+  "dataset_integrity": {
+    "expected_sha256": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0",
+    "before_sha256": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0",
+    "after_sha256": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0",
+    "unchanged": true,
+    "passed": true
+  },
+  "dvc_pointer": {
+    "path": "data/processed/training_data.csv.dvc",
+    "sha256": "686c381b4135ce5fbe3577740dab916512004d6fb209cbf24bacb7996d860439",
+    "git_visible": true
+  },
+  "policy_validation": {
+    "production_artifacts_git_visible": true,
+    "unrelated_model_artifacts_ignored": true,
+    "dataset_ignored": true,
+    "dvc_pointer_git_visible": true,
+    "mlflow_tracking_ignored": true,
+    "training_recovery_archive_ignored": true,
+    "outputs_validation_git_visible": true,
+    "passed": true
+  },
+  "git_status": {
+    "entries": 52,
+    "status": [
+      "M .gitignore",
+      " M Dockerfile",
+      "D  models/.gitkeep",
+      " M requirements.txt",
+      "?? .dockerignore",
+      "?? .github/workflows/ci.yml",
+      "?? api/app.py",
+      "?? app/__init__.py",
+      "?? app/config.py",
+      "?? app/model_loader.py",
+      "?? app/routes.py",
+      "?? data/processed/training_data.csv.dvc",
+      "?? deployment/README.md",
+      "?? dvc.lock",
+      "?? models/production_classifier/MLmodel",
+      "?? models/production_classifier/conda.yaml",
+      "?? models/production_classifier/model.skops",
+      "?? models/production_classifier/python_env.yaml",
+      "?? models/production_classifier/requirements.txt",
+      "?? models/production_classifier/training_metadata.json",
+      "?? models/training_metadata.json",
+      "?? outputs/ci_validation/STEP_6-F_CI_WORKFLOW_LOCAL_VALIDATION_REPORT.txt",
+      "?? outputs/ci_validation/STEP_6-G_FINAL_CI_CD_RELEASE_CHECKPOINT.txt",
+      "?? outputs/docker_validation/STEP_5-G_DOCKER_BUILD_READINESS_REPORT.txt",
+      "?? outputs/docker_validation/STEP_5-H_FINAL_DOCKER_RELEASE_CHECKPOINT.txt",
+      "?? outputs/dvc_validation/STEP_7-J_FINAL_DVC_REPRODUCIBILITY_CHECKPOINT.txt",
+      "?? outputs/part_10_ci_validation/PART_10_FINAL_CI_CD_RELEASE_MANIFEST.json",
+      "?? outputs/part_10_ci_validation/STEP_10_CI_CD_EVIDENCE.json",
+      "?? outputs/part_10_ci_validation/STEP_10_MASTER_GITHUB_ACTIONS_CI_CD_RESULT.json",
+      "?? outputs/part_11_github_release/PART_11_A_RELEASE_CLEANUP_ARTIFACT_POLICY_MANIFEST.json",
+      "?? outputs/part_11_github_release/PART_11_A_RELEASE_CLEANUP_ARTIFACT_POLICY_REPORT.txt",
+      "?? outputs/part_11_github_release/PART_11_B_RELEASE_ARTIFACT_CLEANUP_MANIFEST.json",
+      "?? outputs/part_11_github_release/PART_11_B_RELEASE_ARTIFACT_CLEANUP_REPORT.txt",
+      "?? outputs/part_11_github_release/PART_11_C_FINAL_GIT_STAGING_REVIEW_MANIFEST.json",
+      "?? outputs/part_11_github_release/PART_11_C_FINAL_GIT_STAGING_REVIEW_REPORT.txt",
+      "?? outputs/part_11_github_release/PART_11_D_FINAL_RELEASE_POLICY_REVALIDATION_MANIFEST.json",
+      "?? outputs/part_11_github_release/PART_11_D_FINAL_RELEASE_POLICY_REVALIDATION_REPORT.txt",
+      "?? outputs/part_11_github_release/PART_11_D_REPAIR_FINAL_RELEASE_POLICY_REVALIDATION_MANIFEST.json",
+      "?? outputs/part_11_github_release/PART_11_D_REPAIR_FINAL_RELEASE_POLICY_REVALIDATION_REPORT.txt",
+      "?? outputs/part_11_github_release/STEP_11_GITHUB_RELEASE_INSPECTION.json",
+      "?? outputs/validation/PART_9_FINAL_RELEASE_MANIFEST.json",
+      "?? outputs/validation/coverage_validation_manifest.json",
+      "?? outputs/validation/step_9_f_end_to_end_validation_manifest.json",
+      "?? outputs/validation/test_coverage_validation_summary.json",
+      "?? src/__init__.py",
+      "?? src/pipelines/__init__.py",
+      "?? src/pipelines/train.py",
+      "?? tests/model/test_dataset_integrity.py",
+      "?? tests/model/test_mlflow_production_alias.py",
+      "?? tests/model/test_production_model.py",
+      "?? tests/model/test_training_metadata.py",
+      "?? tests/test_flask_api.py"
+    ]
+  },
+  "release_manifest": {
+    "proposed_staging": [
+      ".dockerignore",
+      ".github/workflows/ci.yml",
+      "Dockerfile",
+      "api/app.py",
+      "app/",
+      "data/processed/training_data.csv.dvc",
+      "deployment/",
+      "dvc.lock",
+      ".gitignore",
+      "outputs/",
+      "requirements.txt",
+      "src/__init__.py",
+      "src/pipelines/__init__.py",
+      "src/pipelines/train.py",
+      "tests/model/test_dataset_integrity.py",
+      "tests/model/test_mlflow_production_alias.py",
+      "tests/model/test_production_model.py",
+      "tests/model/test_training_metadata.py",
+      "tests/test_flask_api.py"
+    ],
+    "proposed_staging_count": 19,
+    "ignored": [
+      "models/.gitkeep",
+      "models/example.keras",
+      "models/example.pkl",
+      "models/example.joblib",
+      "models/example.h5",
+      "models/random_model.skops",
+      "data/processed/training_data.csv",
+      "mlflow_tracking/",
+      "outputs/training_recovery_archive/"
+    ],
+    "ignored_count": 9,
+    "protected": [
+      "models/production_classifier/model.skops",
+      "models/production_classifier/MLmodel",
+      "models/production_classifier/conda.yaml",
+      "models/production_classifier/requirements.txt",
+      "models/production_classifier/python_env.yaml",
+      "models/production_classifier/training_metadata.json"
+    ]
+  },
+  "final_status": "READY_FOR_GIT_ADD"
+}

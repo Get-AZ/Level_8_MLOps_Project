@@ -1,0 +1,524 @@
+{
+  "timestamp": "2026-08-24T03:32:38.464148",
+  "project_root": "/content/drive/MyDrive/Colab Notebooks/ML my Projects/Level_8_MLOps_Project",
+  "mode": "INSPECTION_ONLY",
+  "backup_candidates": [
+    "Dockerfile.pre_flask_alignment_backup",
+    "app/routes.py.recovery_backup",
+    "requirements.txt.pre_gunicorn_backup",
+    "src/pipelines/train.py.pre_target_encoding_fix_backup",
+    "src/pipelines/train.py.step_8_d_backup",
+    "src/pipelines/train.py.step_8_e_label_fix_backup",
+    "src/pipelines/train.py.step_8_e_skops_serialization_backup",
+    "src/pipelines/train.py.step_8_e_skops_serialization_fix_backup",
+    "src/pipelines/train.py.step_8_e_target_encoding_backup",
+    "src/pipelines/train.py.step_8_j_mlflow_logging_repair_backup_20260823_045838"
+  ],
+  "tracking_status": {
+    "backup_candidates": {
+      "Dockerfile.pre_flask_alignment_backup": {
+        "tracked": false,
+        "git_status": "?? Dockerfile.pre_flask_alignment_backup",
+        "exists": true
+      },
+      "app/routes.py.recovery_backup": {
+        "tracked": false,
+        "git_status": "?? app/routes.py.recovery_backup",
+        "exists": true
+      },
+      "requirements.txt.pre_gunicorn_backup": {
+        "tracked": false,
+        "git_status": "?? requirements.txt.pre_gunicorn_backup",
+        "exists": true
+      },
+      "src/pipelines/train.py.pre_target_encoding_fix_backup": {
+        "tracked": false,
+        "git_status": "?? src/pipelines/train.py.pre_target_encoding_fix_backup",
+        "exists": true
+      },
+      "src/pipelines/train.py.step_8_d_backup": {
+        "tracked": false,
+        "git_status": "?? src/pipelines/train.py.step_8_d_backup",
+        "exists": true
+      },
+      "src/pipelines/train.py.step_8_e_label_fix_backup": {
+        "tracked": false,
+        "git_status": "?? src/pipelines/train.py.step_8_e_label_fix_backup",
+        "exists": true
+      },
+      "src/pipelines/train.py.step_8_e_skops_serialization_backup": {
+        "tracked": false,
+        "git_status": "?? src/pipelines/train.py.step_8_e_skops_serialization_backup",
+        "exists": true
+      },
+      "src/pipelines/train.py.step_8_e_skops_serialization_fix_backup": {
+        "tracked": false,
+        "git_status": "?? src/pipelines/train.py.step_8_e_skops_serialization_fix_backup",
+        "exists": true
+      },
+      "src/pipelines/train.py.step_8_e_target_encoding_backup": {
+        "tracked": false,
+        "git_status": "?? src/pipelines/train.py.step_8_e_target_encoding_backup",
+        "exists": true
+      },
+      "src/pipelines/train.py.step_8_j_mlflow_logging_repair_backup_20260823_045838": {
+        "tracked": false,
+        "git_status": "?? src/pipelines/train.py.step_8_j_mlflow_logging_repair_backup_20260823_045838",
+        "exists": true
+      }
+    }
+  },
+  "deleted_file_analysis": {
+    "models_gitkeep": "models/.gitkeep",
+    "was_tracked": false,
+    "models_directory_exists": true,
+    "model_files": [
+      "models/training_metadata.json",
+      "models/production_classifier/model.skops",
+      "models/production_classifier/MLmodel",
+      "models/production_classifier/conda.yaml",
+      "models/production_classifier/requirements.txt",
+      "models/production_classifier/python_env.yaml",
+      "models/production_classifier/training_metadata.json"
+    ]
+  },
+  "production_model": {
+    "directory_exists": true,
+    "files": [
+      "models/production_classifier/model.skops",
+      "models/production_classifier/MLmodel",
+      "models/production_classifier/conda.yaml",
+      "models/production_classifier/requirements.txt",
+      "models/production_classifier/python_env.yaml",
+      "models/production_classifier/training_metadata.json"
+    ]
+  },
+  "dvc_dataset": {},
+  "processed_dataset": {
+    "dataset_exists": true,
+    "dataset_size_mb": 3.5344,
+    "dataset_sha256": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0",
+    "dvc_pointer_exists": true
+  },
+  "mlflow_tracking": {
+    "directory_exists": true,
+    "file_count": 26,
+    "total_size_mb": 1.8381,
+    "files": [
+      "mlflow_tracking/mlflow.db",
+      "mlflow_tracking/artifacts/8a8a0bdd22db4ed0a1afaf48187a03f8/artifacts/metadata/training_metadata.json",
+      "mlflow_tracking/artifacts/dbb866cc9121477c833edf5d54d81098/artifacts/metadata/training_metadata.json",
+      "mlflow_tracking/artifacts/12989e32f4764874ab6961a49c6019d9/artifacts/metadata/training_metadata.json",
+      "mlflow_tracking/artifacts/7c3d71eef6f54f99b10ecd7666d14dd4/artifacts/metadata/training_metadata.json",
+      "mlflow_tracking/artifacts/models/m-a91ef16972e34c1fbb1aaae240d4dfd9/artifacts/MLmodel",
+      "mlflow_tracking/artifacts/models/m-a91ef16972e34c1fbb1aaae240d4dfd9/artifacts/model.skops",
+      "mlflow_tracking/artifacts/models/m-a91ef16972e34c1fbb1aaae240d4dfd9/artifacts/requirements.txt",
+      "mlflow_tracking/artifacts/models/m-a91ef16972e34c1fbb1aaae240d4dfd9/artifacts/conda.yaml",
+      "mlflow_tracking/artifacts/models/m-a91ef16972e34c1fbb1aaae240d4dfd9/artifacts/python_env.yaml",
+      "mlflow_tracking/artifacts/models/m-a91ef16972e34c1fbb1aaae240d4dfd9/artifacts/registered_model_meta",
+      "mlflow_tracking/artifacts/models/m-ef448349c31845d198cdaeabc4928e7a/artifacts/model.skops",
+      "mlflow_tracking/artifacts/models/m-ef448349c31845d198cdaeabc4928e7a/artifacts/MLmodel",
+      "mlflow_tracking/artifacts/models/m-ef448349c31845d198cdaeabc4928e7a/artifacts/python_env.yaml",
+      "mlflow_tracking/artifacts/models/m-ef448349c31845d198cdaeabc4928e7a/artifacts/requirements.txt",
+      "mlflow_tracking/artifacts/models/m-ef448349c31845d198cdaeabc4928e7a/artifacts/conda.yaml",
+      "mlflow_tracking/artifacts/models/m-cdd11399c67c4b86a556ad868d2acca0/artifacts/MLmodel",
+      "mlflow_tracking/artifacts/models/m-cdd11399c67c4b86a556ad868d2acca0/artifacts/model.skops",
+      "mlflow_tracking/artifacts/models/m-cdd11399c67c4b86a556ad868d2acca0/artifacts/python_env.yaml",
+      "mlflow_tracking/artifacts/models/m-cdd11399c67c4b86a556ad868d2acca0/artifacts/conda.yaml",
+      "mlflow_tracking/artifacts/models/m-cdd11399c67c4b86a556ad868d2acca0/artifacts/requirements.txt",
+      "mlflow_tracking/artifacts/models/m-d3f0dd5c247344b7befccb151ce4fd82/artifacts/model.skops",
+      "mlflow_tracking/artifacts/models/m-d3f0dd5c247344b7befccb151ce4fd82/artifacts/MLmodel",
+      "mlflow_tracking/artifacts/models/m-d3f0dd5c247344b7befccb151ce4fd82/artifacts/conda.yaml",
+      "mlflow_tracking/artifacts/models/m-d3f0dd5c247344b7befccb151ce4fd82/artifacts/requirements.txt",
+      "mlflow_tracking/artifacts/models/m-d3f0dd5c247344b7befccb151ce4fd82/artifacts/python_env.yaml"
+    ]
+  },
+  "validation_evidence": {
+    "directory_exists": true,
+    "file_count": 4,
+    "files": [
+      "outputs/validation/coverage_validation_manifest.json",
+      "outputs/validation/test_coverage_validation_summary.json",
+      "outputs/validation/step_9_f_end_to_end_validation_manifest.json",
+      "outputs/validation/PART_9_FINAL_RELEASE_MANIFEST.json"
+    ]
+  },
+  "training_recovery_archive": {
+    "directory_exists": true,
+    "file_count": 21,
+    "files": [
+      "outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/training_metadata.json",
+      "outputs/training_recovery_archive/step_8_h_dvc_ownership_fix_20260823_042137/training_metadata.json",
+      "outputs/training_recovery_archive/step_8_j_mlflow_model_logging_verification_20260823_051310/model.skops",
+      "outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/training_metadata.json",
+      "outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/production_classifier/MLmodel",
+      "outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/production_classifier/model.skops",
+      "outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/production_classifier/python_env.yaml",
+      "outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/production_classifier/requirements.txt",
+      "outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/production_classifier/conda.yaml",
+      "outputs/training_recovery_archive/step_8_h_dvc_reproduction_retry_20260823_043226/production_classifier/MLmodel",
+      "outputs/training_recovery_archive/step_8_h_dvc_reproduction_retry_20260823_043226/production_classifier/model.skops",
+      "outputs/training_recovery_archive/step_8_h_dvc_reproduction_retry_20260823_043226/production_classifier/requirements.txt",
+      "outputs/training_recovery_archive/step_8_h_dvc_reproduction_retry_20260823_043226/production_classifier/python_env.yaml",
+      "outputs/training_recovery_archive/step_8_h_dvc_reproduction_retry_20260823_043226/production_classifier/conda.yaml",
+      "outputs/training_recovery_archive/step_8_h_dvc_ownership_fix_20260823_042137/production_classifier/model.skops",
+      "outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/production_classifier/model.skops",
+      "outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/production_classifier/MLmodel",
+      "outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/production_classifier/python_env.yaml",
+      "outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/production_classifier/requirements.txt",
+      "outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/production_classifier/conda.yaml",
+      "outputs/training_recovery_archive/step_8_e_previous_model_20260823_031041/production_classifier/model.skops"
+    ]
+  },
+  "large_files": [],
+  "environment_security": {
+    "targets": {
+      ".env": {
+        "exists": false
+      },
+      ".env.example": {
+        "exists": true
+      },
+      ".env.local": {
+        "exists": false
+      },
+      ".env.production": {
+        "exists": false
+      },
+      ".env.development": {
+        "exists": false
+      },
+      "credentials.json": {
+        "exists": false
+      },
+      "service-account.json": {
+        "exists": false
+      },
+      "secrets.json": {
+        "exists": false
+      }
+    },
+    "suspicious_files": []
+  },
+  "github_actions": {
+    "directory_exists": true,
+    "files": [
+      ".github/workflows/.gitkeep",
+      ".github/workflows/ci.yml"
+    ]
+  },
+  "docker_release": {
+    "Dockerfile": true,
+    ".dockerignore": true,
+    "docker-compose.yml": true
+  },
+  "gitignore": {
+    "exists": true,
+    "entry_count": 48,
+    "sha256": "7be49d4bc4455df14ea27e3e6bc8896230079d86f1ff7fcbe20dc7d5d268deda"
+  },
+  "release_policy": {
+    "TRACK": [
+      ".dockerignore",
+      ".env.example",
+      ".gitignore",
+      "Dockerfile",
+      "LICENSE",
+      "MLproject",
+      "README.md",
+      "docker-compose.yml",
+      "dvc.lock",
+      "dvc.yaml",
+      "params.yaml",
+      "requirements.txt",
+      ".github/workflows/ci.yml",
+      "app/",
+      "api/",
+      "src/",
+      "tests/",
+      "deployment/"
+    ],
+    "IGNORE": [],
+    "REMOVE": [
+      "Dockerfile.pre_flask_alignment_backup",
+      "app/routes.py.recovery_backup",
+      "requirements.txt.pre_gunicorn_backup",
+      "src/pipelines/train.py.pre_target_encoding_fix_backup",
+      "src/pipelines/train.py.step_8_d_backup",
+      "src/pipelines/train.py.step_8_e_label_fix_backup",
+      "src/pipelines/train.py.step_8_e_skops_serialization_backup",
+      "src/pipelines/train.py.step_8_e_skops_serialization_fix_backup",
+      "src/pipelines/train.py.step_8_e_target_encoding_backup",
+      "src/pipelines/train.py.step_8_j_mlflow_logging_repair_backup_20260823_045838"
+    ],
+    "REVIEW": [
+      "models/production_classifier",
+      "data/processed/training_data.csv",
+      "data/processed/training_data.csv.dvc",
+      "mlflow_tracking",
+      "outputs/validation",
+      "outputs/training_recovery_archive",
+      "outputs/"
+    ]
+  },
+  "final_decision": {
+    "status": "NOT_READY",
+    "remove_count": 10,
+    "ignore_count": 0,
+    "review_count": 7
+  },
+  "working_tree": {
+    "status_entries": [
+      "M .gitignore",
+      " M Dockerfile",
+      "D  models/.gitkeep",
+      " M requirements.txt",
+      "?? .dockerignore",
+      "?? .env.example",
+      "?? .github/workflows/ci.yml",
+      "?? Dockerfile.pre_flask_alignment_backup",
+      "?? api/app.py",
+      "?? app/__init__.py",
+      "?? app/config.py",
+      "?? app/model_loader.py",
+      "?? app/routes.py",
+      "?? app/routes.py.recovery_backup",
+      "?? coverage.xml",
+      "?? data/processed/training_data.csv.dvc",
+      "?? deployment/README.md",
+      "?? dvc.lock",
+      "?? mlflow_tracking/artifacts/12989e32f4764874ab6961a49c6019d9/artifacts/metadata/training_metadata.json",
+      "?? mlflow_tracking/artifacts/7c3d71eef6f54f99b10ecd7666d14dd4/artifacts/metadata/training_metadata.json",
+      "?? mlflow_tracking/artifacts/8a8a0bdd22db4ed0a1afaf48187a03f8/artifacts/metadata/training_metadata.json",
+      "?? mlflow_tracking/artifacts/dbb866cc9121477c833edf5d54d81098/artifacts/metadata/training_metadata.json",
+      "?? mlflow_tracking/mlflow.db",
+      "?? outputs/ci_validation/STEP_6-F_CI_WORKFLOW_LOCAL_VALIDATION_REPORT.txt",
+      "?? outputs/ci_validation/STEP_6-G_FINAL_CI_CD_RELEASE_CHECKPOINT.txt",
+      "?? outputs/docker_validation/STEP_5-G_DOCKER_BUILD_READINESS_REPORT.txt",
+      "?? outputs/docker_validation/STEP_5-H_FINAL_DOCKER_RELEASE_CHECKPOINT.txt",
+      "?? outputs/dvc_validation/STEP_7-J_FINAL_DVC_REPRODUCIBILITY_CHECKPOINT.txt",
+      "?? outputs/part_10_ci_validation/PART_10_FINAL_CI_CD_RELEASE_MANIFEST.json",
+      "?? outputs/part_10_ci_validation/STEP_10_CI_CD_EVIDENCE.json",
+      "?? outputs/part_10_ci_validation/STEP_10_MASTER_GITHUB_ACTIONS_CI_CD_RESULT.json",
+      "?? outputs/part_11_github_release/STEP_11_GITHUB_RELEASE_INSPECTION.json",
+      "?? outputs/training_recovery_archive/step_8_e_previous_model_20260823_031041/production_classifier/model.skops",
+      "?? outputs/training_recovery_archive/step_8_h_dvc_ownership_fix_20260823_042137/production_classifier/model.skops",
+      "?? outputs/training_recovery_archive/step_8_h_dvc_ownership_fix_20260823_042137/training_metadata.json",
+      "?? outputs/training_recovery_archive/step_8_h_dvc_reproduction_retry_20260823_043226/production_classifier/MLmodel",
+      "?? outputs/training_recovery_archive/step_8_h_dvc_reproduction_retry_20260823_043226/production_classifier/conda.yaml",
+      "?? outputs/training_recovery_archive/step_8_h_dvc_reproduction_retry_20260823_043226/production_classifier/model.skops",
+      "?? outputs/training_recovery_archive/step_8_h_dvc_reproduction_retry_20260823_043226/production_classifier/python_env.yaml",
+      "?? outputs/training_recovery_archive/step_8_h_dvc_reproduction_retry_20260823_043226/production_classifier/requirements.txt",
+      "?? outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/production_classifier/MLmodel",
+      "?? outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/production_classifier/conda.yaml",
+      "?? outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/production_classifier/model.skops",
+      "?? outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/production_classifier/python_env.yaml",
+      "?? outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/production_classifier/requirements.txt",
+      "?? outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/training_metadata.json",
+      "?? outputs/training_recovery_archive/step_8_j_mlflow_model_logging_verification_20260823_051310/model.skops",
+      "?? outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/production_classifier/MLmodel",
+      "?? outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/production_classifier/conda.yaml",
+      "?? outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/production_classifier/model.skops",
+      "?? outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/production_classifier/python_env.yaml",
+      "?? outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/production_classifier/requirements.txt",
+      "?? outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/training_metadata.json",
+      "?? outputs/validation/PART_9_FINAL_RELEASE_MANIFEST.json",
+      "?? outputs/validation/coverage_validation_manifest.json",
+      "?? outputs/validation/step_9_f_end_to_end_validation_manifest.json",
+      "?? outputs/validation/test_coverage_validation_summary.json",
+      "?? requirements.txt.pre_gunicorn_backup",
+      "?? src/__init__.py",
+      "?? src/pipelines/__init__.py",
+      "?? src/pipelines/train.py",
+      "?? src/pipelines/train.py.pre_target_encoding_fix_backup",
+      "?? src/pipelines/train.py.step_8_d_backup",
+      "?? src/pipelines/train.py.step_8_e_label_fix_backup",
+      "?? src/pipelines/train.py.step_8_e_skops_serialization_backup",
+      "?? src/pipelines/train.py.step_8_e_skops_serialization_fix_backup",
+      "?? src/pipelines/train.py.step_8_e_target_encoding_backup",
+      "?? src/pipelines/train.py.step_8_j_mlflow_logging_repair_backup_20260823_045838",
+      "?? tests/model/test_dataset_integrity.py",
+      "?? tests/model/test_mlflow_production_alias.py",
+      "?? tests/model/test_production_model.py",
+      "?? tests/model/test_training_metadata.py",
+      "?? tests/test_flask_api.py"
+    ],
+    "modified": [
+      "gitignore",
+      "Dockerfile",
+      "requirements.txt"
+    ],
+    "deleted": [
+      "models/.gitkeep"
+    ],
+    "added": [],
+    "untracked": [
+      ".dockerignore",
+      ".env.example",
+      ".github/workflows/ci.yml",
+      "Dockerfile.pre_flask_alignment_backup",
+      "api/app.py",
+      "app/__init__.py",
+      "app/config.py",
+      "app/model_loader.py",
+      "app/routes.py",
+      "app/routes.py.recovery_backup",
+      "coverage.xml",
+      "data/processed/training_data.csv.dvc",
+      "deployment/README.md",
+      "dvc.lock",
+      "mlflow_tracking/artifacts/12989e32f4764874ab6961a49c6019d9/artifacts/metadata/training_metadata.json",
+      "mlflow_tracking/artifacts/7c3d71eef6f54f99b10ecd7666d14dd4/artifacts/metadata/training_metadata.json",
+      "mlflow_tracking/artifacts/8a8a0bdd22db4ed0a1afaf48187a03f8/artifacts/metadata/training_metadata.json",
+      "mlflow_tracking/artifacts/dbb866cc9121477c833edf5d54d81098/artifacts/metadata/training_metadata.json",
+      "mlflow_tracking/mlflow.db",
+      "outputs/ci_validation/STEP_6-F_CI_WORKFLOW_LOCAL_VALIDATION_REPORT.txt",
+      "outputs/ci_validation/STEP_6-G_FINAL_CI_CD_RELEASE_CHECKPOINT.txt",
+      "outputs/docker_validation/STEP_5-G_DOCKER_BUILD_READINESS_REPORT.txt",
+      "outputs/docker_validation/STEP_5-H_FINAL_DOCKER_RELEASE_CHECKPOINT.txt",
+      "outputs/dvc_validation/STEP_7-J_FINAL_DVC_REPRODUCIBILITY_CHECKPOINT.txt",
+      "outputs/part_10_ci_validation/PART_10_FINAL_CI_CD_RELEASE_MANIFEST.json",
+      "outputs/part_10_ci_validation/STEP_10_CI_CD_EVIDENCE.json",
+      "outputs/part_10_ci_validation/STEP_10_MASTER_GITHUB_ACTIONS_CI_CD_RESULT.json",
+      "outputs/part_11_github_release/STEP_11_GITHUB_RELEASE_INSPECTION.json",
+      "outputs/training_recovery_archive/step_8_e_previous_model_20260823_031041/production_classifier/model.skops",
+      "outputs/training_recovery_archive/step_8_h_dvc_ownership_fix_20260823_042137/production_classifier/model.skops",
+      "outputs/training_recovery_archive/step_8_h_dvc_ownership_fix_20260823_042137/training_metadata.json",
+      "outputs/training_recovery_archive/step_8_h_dvc_reproduction_retry_20260823_043226/production_classifier/MLmodel",
+      "outputs/training_recovery_archive/step_8_h_dvc_reproduction_retry_20260823_043226/production_classifier/conda.yaml",
+      "outputs/training_recovery_archive/step_8_h_dvc_reproduction_retry_20260823_043226/production_classifier/model.skops",
+      "outputs/training_recovery_archive/step_8_h_dvc_reproduction_retry_20260823_043226/production_classifier/python_env.yaml",
+      "outputs/training_recovery_archive/step_8_h_dvc_reproduction_retry_20260823_043226/production_classifier/requirements.txt",
+      "outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/production_classifier/MLmodel",
+      "outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/production_classifier/conda.yaml",
+      "outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/production_classifier/model.skops",
+      "outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/production_classifier/python_env.yaml",
+      "outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/production_classifier/requirements.txt",
+      "outputs/training_recovery_archive/step_8_h_pre_reproduction_20260823_041338/training_metadata.json",
+      "outputs/training_recovery_archive/step_8_j_mlflow_model_logging_verification_20260823_051310/model.skops",
+      "outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/production_classifier/MLmodel",
+      "outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/production_classifier/conda.yaml",
+      "outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/production_classifier/model.skops",
+      "outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/production_classifier/python_env.yaml",
+      "outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/production_classifier/requirements.txt",
+      "outputs/training_recovery_archive/step_8_j_pre_save_model_collision_20260823_052301/training_metadata.json",
+      "outputs/validation/PART_9_FINAL_RELEASE_MANIFEST.json",
+      "outputs/validation/coverage_validation_manifest.json",
+      "outputs/validation/step_9_f_end_to_end_validation_manifest.json",
+      "outputs/validation/test_coverage_validation_summary.json",
+      "requirements.txt.pre_gunicorn_backup",
+      "src/__init__.py",
+      "src/pipelines/__init__.py",
+      "src/pipelines/train.py",
+      "src/pipelines/train.py.pre_target_encoding_fix_backup",
+      "src/pipelines/train.py.step_8_d_backup",
+      "src/pipelines/train.py.step_8_e_label_fix_backup",
+      "src/pipelines/train.py.step_8_e_skops_serialization_backup",
+      "src/pipelines/train.py.step_8_e_skops_serialization_fix_backup",
+      "src/pipelines/train.py.step_8_e_target_encoding_backup",
+      "src/pipelines/train.py.step_8_j_mlflow_logging_repair_backup_20260823_045838",
+      "tests/model/test_dataset_integrity.py",
+      "tests/model/test_mlflow_production_alias.py",
+      "tests/model/test_production_model.py",
+      "tests/model/test_training_metadata.py",
+      "tests/test_flask_api.py"
+    ]
+  },
+  "backup_metadata": [
+    {
+      "path": "Dockerfile.pre_flask_alignment_backup",
+      "size_bytes": 366,
+      "size_mb": 0.0003,
+      "sha256": "dfe65be3b5c3aacad07ee3950672e9013bd40e770d94ab5d7f2d533b220eecbb",
+      "tracked": false
+    },
+    {
+      "path": "app/routes.py.recovery_backup",
+      "size_bytes": 552,
+      "size_mb": 0.0005,
+      "sha256": "1ec47468dcde0c02a8cb9d7e4170a4054dc7b3bf72560ee3c634b9969ddc0576",
+      "tracked": false
+    },
+    {
+      "path": "requirements.txt.pre_gunicorn_backup",
+      "size_bytes": 208,
+      "size_mb": 0.0002,
+      "sha256": "0896384ece2c7d78413bbdad8e1dca6926f879af8a347cd25798a38cacf64a6b",
+      "tracked": false
+    },
+    {
+      "path": "src/pipelines/train.py.pre_target_encoding_fix_backup",
+      "size_bytes": 9643,
+      "size_mb": 0.0092,
+      "sha256": "b7ebb282e14a8455c54337a7ddc8951bf2e5be0a3c69ce20db3d4d524270fabd",
+      "tracked": false
+    },
+    {
+      "path": "src/pipelines/train.py.step_8_d_backup",
+      "size_bytes": 5590,
+      "size_mb": 0.0053,
+      "sha256": "537e96c29556328837d10602cc1c7e66013d54cd6c6a8f35c32d61d22772db55",
+      "tracked": false
+    },
+    {
+      "path": "src/pipelines/train.py.step_8_e_label_fix_backup",
+      "size_bytes": 9643,
+      "size_mb": 0.0092,
+      "sha256": "b7ebb282e14a8455c54337a7ddc8951bf2e5be0a3c69ce20db3d4d524270fabd",
+      "tracked": false
+    },
+    {
+      "path": "src/pipelines/train.py.step_8_e_skops_serialization_backup",
+      "size_bytes": 10232,
+      "size_mb": 0.0098,
+      "sha256": "6c7d5f9bed12cec5d3b760032896f5a5ca55472dc010e3fec6c46796f6d74554",
+      "tracked": false
+    },
+    {
+      "path": "src/pipelines/train.py.step_8_e_skops_serialization_fix_backup",
+      "size_bytes": 10232,
+      "size_mb": 0.0098,
+      "sha256": "6c7d5f9bed12cec5d3b760032896f5a5ca55472dc010e3fec6c46796f6d74554",
+      "tracked": false
+    },
+    {
+      "path": "src/pipelines/train.py.step_8_e_target_encoding_backup",
+      "size_bytes": 9643,
+      "size_mb": 0.0092,
+      "sha256": "b7ebb282e14a8455c54337a7ddc8951bf2e5be0a3c69ce20db3d4d524270fabd",
+      "tracked": false
+    },
+    {
+      "path": "src/pipelines/train.py.step_8_j_mlflow_logging_repair_backup_20260823_045838",
+      "size_bytes": 10540,
+      "size_mb": 0.0101,
+      "sha256": "512f04c319bc58c4a7cf218334d273beb06639d92f4d254cc810b55b18ee4640",
+      "tracked": false
+    }
+  ],
+  "tracking_sensitive_artifacts": {
+    "models": [],
+    "data": [
+      "data/external/.gitkeep",
+      "data/processed/.gitkeep",
+      "data/raw/.gitkeep"
+    ],
+    "mlflow_tracking": [],
+    "outputs": [],
+    "outputs/validation": [],
+    "outputs/training_recovery_archive": []
+  },
+  "warnings": [
+    "Production model artifact requires release-policy confirmation",
+    "Local MLflow tracking artifacts require release-policy confirmation",
+    "Training recovery archive requires explicit release policy",
+    ".gitignore may need pattern: *.pyc"
+  ],
+  "failures": [],
+  "manifest": {
+    "generated_at": "2026-08-24T03:32:38.464148",
+    "report_path": "/content/drive/MyDrive/Colab Notebooks/ML my Projects/Level_8_MLOps_Project/outputs/part_11_github_release/PART_11_A_RELEASE_CLEANUP_ARTIFACT_POLICY_REPORT.txt",
+    "manifest_path": "/content/drive/MyDrive/Colab Notebooks/ML my Projects/Level_8_MLOps_Project/outputs/part_11_github_release/PART_11_A_RELEASE_CLEANUP_ARTIFACT_POLICY_MANIFEST.json",
+    "inspection_only": true
+  }
+}

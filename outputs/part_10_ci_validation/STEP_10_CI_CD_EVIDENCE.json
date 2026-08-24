@@ -1,0 +1,26 @@
+{
+  "workflow": {
+    "path": ".github/workflows/ci.yml",
+    "size": 2732,
+    "sha256": "e05b607af7b048c183093de3880a955a6b2ab8c47196ad7106f9a0e450ae7966"
+  },
+  "coverage": {
+    "path": "coverage.xml",
+    "size": 9244,
+    "sha256": "de02acb3658c095a1a6af6b38d561af412f39226ad6f58e428603ca24aed4c11"
+  },
+  "test_files": [
+    "tests/model/test_dataset_integrity.py",
+    "tests/model/test_mlflow_production_alias.py",
+    "tests/model/test_production_model.py",
+    "tests/model/test_training_metadata.py",
+    "tests/test_flask_api.py"
+  ],
+  "local_pytest": {
+    "status": "PASS"
+  },
+  "docker_build": false,
+  "dvc_reproduction": false,
+  "git_mutation": false,
+  "workflow_modification": false
+}

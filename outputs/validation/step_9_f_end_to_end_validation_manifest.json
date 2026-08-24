@@ -1,0 +1,55 @@
+{
+  "ci_cd": {
+    "workflow": ".github/workflows/ci.yml",
+    "workflow_valid": true
+  },
+  "coverage": {
+    "expected_percent": 19.19,
+    "line_rate_percent": 19.19
+  },
+  "cross_component_consistency": true,
+  "dataset": {
+    "path": "data/processed/training_data.csv",
+    "sha256": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0",
+    "size_bytes": 3706094
+  },
+  "docker": {
+    "dockerfile": true,
+    "dockerignore": true
+  },
+  "dvc": {
+    "dvc_lock": true,
+    "dvc_yaml": true,
+    "params_yaml": true
+  },
+  "git": {
+    "branch": "main",
+    "head": "dde358f6ed704738b58cc6b7c47c474037c6b522",
+    "remote_configured": true
+  },
+  "mlflow": {
+    "alias": "production",
+    "dataset_sha256": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0",
+    "registered_model": "Level_8_Production_Classifier",
+    "run_id": "8a8a0bdd22db4ed0a1afaf48187a03f8",
+    "run_status": "FINISHED",
+    "version": "1"
+  },
+  "no_mutation_performed": true,
+  "production_model": {
+    "path": "models/production_classifier/model.skops",
+    "sha256": "bef31cf5de9ab811d0482764da0c232cbd0fced4a18d8e0fe64c6800583582f4",
+    "size_bytes": 251449
+  },
+  "project_root": "/content/drive/MyDrive/Colab Notebooks/ML my Projects/Level_8_MLOps_Project",
+  "status": "PASS",
+  "step": "9-F",
+  "tests": {
+    "success_rate": 100.0,
+    "test_files": 5,
+    "tests_failed": 0,
+    "tests_passed": 39
+  },
+  "title": "Master End-to-End MLOps Validation",
+  "validation_only": true
+}

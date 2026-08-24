@@ -1,0 +1,84 @@
+# ============================================================
+# Level 8 — MLOps
+# Docker Build Context Exclusions
+# ============================================================
+
+# Git
+.git
+.git/*
+.gitignore
+.gitattributes
+
+# DVC metadata/cache
+.dvc/cache
+.dvc/tmp
+.dvc/.cache
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python environments
+.venv/
+venv/
+env/
+ENV/
+
+# Testing / coverage
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# Jupyter / Colab checkpoints
+.ipynb_checkpoints/
+
+# Secrets / local environment
+.env
+.env.*
+!.env.example
+
+# MLflow local tracking artifacts
+mlruns/
+
+# Local generated outputs
+outputs/
+logs/
+
+# Large local datasets
+data/
+
+# Model artifacts not required for the API image
+models/
+
+# Training notebooks
+notebooks/
+
+# IDE / editor files
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+
+# Documentation / project packaging
+*.zip
+*.tar
+*.tar.gz
+
+# Docker development artifacts
+docker-compose.override.yml
+
+# Recovery / backup files
+*.recovery_backup
+*.pre_*_backup

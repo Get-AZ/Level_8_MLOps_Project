@@ -1,0 +1,278 @@
+{
+  "part": 11,
+  "step": "STEP_11_MASTER_GITHUB_RELEASE_INSPECTION",
+  "timestamp_utc": "2026-08-24T03:29:07.748840+00:00",
+  "project_root": "/content/drive/MyDrive/Colab Notebooks/ML my Projects/Level_8_MLOps_Project",
+  "branch": "main",
+  "head_commit": "dde358f6ed704738b58cc6b7c47c474037c6b522",
+  "working_tree": {
+    "status_entries": 32,
+    "modified_files": [
+      "gitignore",
+      "Dockerfile",
+      "requirements.txt"
+    ],
+    "deleted_files": [
+      "models/.gitkeep"
+    ],
+    "untracked_files": [
+      ".dockerignore",
+      ".env.example",
+      ".github/workflows/ci.yml",
+      "Dockerfile.pre_flask_alignment_backup",
+      "api/app.py",
+      "app/",
+      "coverage.xml",
+      "data/processed/training_data.csv.dvc",
+      "deployment/",
+      "dvc.lock",
+      "mlflow_tracking/",
+      "outputs/",
+      "requirements.txt.pre_gunicorn_backup",
+      "src/__init__.py",
+      "src/pipelines/__init__.py",
+      "src/pipelines/train.py",
+      "src/pipelines/train.py.pre_target_encoding_fix_backup",
+      "src/pipelines/train.py.step_8_d_backup",
+      "src/pipelines/train.py.step_8_e_label_fix_backup",
+      "src/pipelines/train.py.step_8_e_skops_serialization_backup",
+      "src/pipelines/train.py.step_8_e_skops_serialization_fix_backup",
+      "src/pipelines/train.py.step_8_e_target_encoding_backup",
+      "src/pipelines/train.py.step_8_j_mlflow_logging_repair_backup_20260823_045838",
+      "tests/model/test_dataset_integrity.py",
+      "tests/model/test_mlflow_production_alias.py",
+      "tests/model/test_production_model.py",
+      "tests/model/test_training_metadata.py",
+      "tests/test_flask_api.py"
+    ]
+  },
+  "classification_counts": {
+    "TRACK": 18,
+    "IGNORE": 0,
+    "REMOVE": 9,
+    "REVIEW": 1
+  },
+  "file_classification": {
+    ".dockerignore": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    ".env.example": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    ".github/workflows/ci.yml": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    "Dockerfile.pre_flask_alignment_backup": {
+      "classification": "REMOVE",
+      "reason": "Temporary or backup artifact"
+    },
+    "api/app.py": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    "app/": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    "coverage.xml": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    "data/processed/training_data.csv.dvc": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    "deployment/": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    "dvc.lock": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    "mlflow_tracking/": {
+      "classification": "REVIEW",
+      "reason": "Production or generated artifact requires release-policy review"
+    },
+    "outputs/": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    "requirements.txt.pre_gunicorn_backup": {
+      "classification": "REMOVE",
+      "reason": "Temporary or backup artifact"
+    },
+    "src/__init__.py": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    "src/pipelines/__init__.py": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    "src/pipelines/train.py": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    "src/pipelines/train.py.pre_target_encoding_fix_backup": {
+      "classification": "REMOVE",
+      "reason": "Temporary or backup artifact"
+    },
+    "src/pipelines/train.py.step_8_d_backup": {
+      "classification": "REMOVE",
+      "reason": "Temporary or backup artifact"
+    },
+    "src/pipelines/train.py.step_8_e_label_fix_backup": {
+      "classification": "REMOVE",
+      "reason": "Temporary or backup artifact"
+    },
+    "src/pipelines/train.py.step_8_e_skops_serialization_backup": {
+      "classification": "REMOVE",
+      "reason": "Temporary or backup artifact"
+    },
+    "src/pipelines/train.py.step_8_e_skops_serialization_fix_backup": {
+      "classification": "REMOVE",
+      "reason": "Temporary or backup artifact"
+    },
+    "src/pipelines/train.py.step_8_e_target_encoding_backup": {
+      "classification": "REMOVE",
+      "reason": "Temporary or backup artifact"
+    },
+    "src/pipelines/train.py.step_8_j_mlflow_logging_repair_backup_20260823_045838": {
+      "classification": "REMOVE",
+      "reason": "Temporary or backup artifact"
+    },
+    "tests/model/test_dataset_integrity.py": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    "tests/model/test_mlflow_production_alias.py": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    "tests/model/test_production_model.py": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    "tests/model/test_training_metadata.py": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    },
+    "tests/test_flask_api.py": {
+      "classification": "TRACK",
+      "reason": "Project source or release-related artifact"
+    }
+  },
+  "expected_release_files": {
+    ".dockerignore": true,
+    ".env.example": true,
+    ".gitignore": true,
+    "Dockerfile": true,
+    "LICENSE": true,
+    "MLproject": true,
+    "README.md": true,
+    "docker-compose.yml": true,
+    "dvc.lock": true,
+    "dvc.yaml": true,
+    "params.yaml": true,
+    "requirements.txt": true,
+    ".github/workflows/ci.yml": true
+  },
+  "expected_release_directories": {
+    "app": true,
+    "api": true,
+    "src": true,
+    "tests": true,
+    "data": true,
+    "deployment": true,
+    ".github": true
+  },
+  "gitignore": {
+    "path": ".gitignore",
+    "entries": 48,
+    "sha256": "7be49d4bc4455df14ea27e3e6bc8896230079d86f1ff7fcbe20dc7d5d268deda"
+  },
+  "production_artifact_policy_review": {
+    "Production model": {
+      "path": "models/production_classifier",
+      "exists": true
+    },
+    "Production dataset": {
+      "path": "data/processed/training_data.csv",
+      "exists": true
+    },
+    "DVC dataset pointer": {
+      "path": "data/processed/training_data.csv.dvc",
+      "exists": true
+    },
+    "MLflow tracking": {
+      "path": "mlflow_tracking",
+      "exists": true
+    },
+    "Validation evidence": {
+      "path": "outputs/validation",
+      "exists": true
+    },
+    "Training recovery archive": {
+      "path": "outputs/training_recovery_archive",
+      "exists": true
+    }
+  },
+  "backup_temporary_candidates": [
+    {
+      "path": "Dockerfile.pre_flask_alignment_backup",
+      "reason": "Temporary or backup artifact"
+    },
+    {
+      "path": "requirements.txt.pre_gunicorn_backup",
+      "reason": "Temporary or backup artifact"
+    },
+    {
+      "path": "app/routes.py.recovery_backup",
+      "reason": "Temporary or backup artifact"
+    },
+    {
+      "path": "src/pipelines/train.py.step_8_d_backup",
+      "reason": "Temporary or backup artifact"
+    },
+    {
+      "path": "src/pipelines/train.py.pre_target_encoding_fix_backup",
+      "reason": "Temporary or backup artifact"
+    },
+    {
+      "path": "src/pipelines/train.py.step_8_e_target_encoding_backup",
+      "reason": "Temporary or backup artifact"
+    },
+    {
+      "path": "src/pipelines/train.py.step_8_e_label_fix_backup",
+      "reason": "Temporary or backup artifact"
+    },
+    {
+      "path": "src/pipelines/train.py.step_8_e_skops_serialization_backup",
+      "reason": "Temporary or backup artifact"
+    },
+    {
+      "path": "src/pipelines/train.py.step_8_e_skops_serialization_fix_backup",
+      "reason": "Temporary or backup artifact"
+    },
+    {
+      "path": "src/pipelines/train.py.step_8_j_mlflow_logging_repair_backup_20260823_045838",
+      "reason": "Temporary or backup artifact"
+    }
+  ],
+  "commit_readiness": "NOT READY \u2014 REVIEW / CLEANUP REQUIRED",
+  "validation_policy": {
+    "file_deletion": false,
+    "git_add": false,
+    "git_commit": false,
+    "git_push": false,
+    "git_reset": false,
+    "model_modification": false,
+    "dataset_modification": false,
+    "mlflow_registry_modification": false
+  },
+  "master_result": "INSPECTION COMPLETE"
+}

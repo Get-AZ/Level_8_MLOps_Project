@@ -1,0 +1,120 @@
+name: Level 8 MLOps CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+
+  validate:
+
+    name: Validate MLOps Application
+
+    runs-on: ubuntu-latest
+
+    steps:
+
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Upgrade pip
+        run: python -m pip install --upgrade pip
+
+      - name: Install project dependencies
+        run: python -m pip install -r requirements.txt
+
+      - name: Validate MLOps configuration
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import yaml
+
+          root = Path(".")
+
+          required_files = [
+              "MLproject",
+              "dvc.yaml",
+              "params.yaml",
+              "requirements.txt",
+          ]
+
+          for file_name in required_files:
+              path = root / file_name
+
+              if not path.exists():
+                  raise SystemExit(
+                      f"Missing required file: {file_name}"
+                  )
+
+              print(f"PASS — {file_name}")
+
+          for file_name in [
+              "MLproject",
+              "dvc.yaml",
+              "params.yaml",
+          ]:
+              path = root / file_name
+
+              with path.open(
+                  "r",
+                  encoding="utf-8"
+              ) as file:
+                  data = yaml.safe_load(file)
+
+              if not isinstance(data, dict):
+                  raise SystemExit(
+                      f"Invalid YAML structure: {file_name}"
+                  )
+
+              print(
+                  f"PASS — YAML structure valid: {file_name}"
+              )
+
+          print("MLOps configuration validation completed.")
+          PY
+
+      - name: Validate Python source
+        run: |
+          python - <<'PY'
+          from pathlib import Path
+          import ast
+
+          source_files = [
+              Path("api/app.py"),
+              Path("app/__init__.py"),
+              Path("app/config.py"),
+              Path("app/routes.py"),
+          ]
+
+          for path in source_files:
+
+              if not path.exists():
+                  raise SystemExit(
+                      f"Missing Python source: {path}"
+                  )
+
+              ast.parse(
+                  path.read_text(
+                      encoding="utf-8"
+                  )
+              )
+
+              print(
+                  f"PASS — Python AST valid: {path}"
+              )
+
+          print("Python source validation completed.")
+          PY
+
+      - name: Run pytest
+        run: python -m pytest tests/ -v

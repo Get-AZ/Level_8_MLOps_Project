@@ -1,0 +1,56 @@
+LEVEL 8 — MLOps
+PART 6 — CI/CD & AUTOMATED MLOps VALIDATION
+STEP 6-F — CI WORKFLOW LOCAL SIMULATION & FULL VALIDATION
+
+PROJECT ROOT
+/content/drive/MyDrive/Colab Notebooks/ML my Projects/Level_8_MLOps_Project
+
+CI WORKFLOW
+.github/workflows/ci.yml
+
+WORKFLOW
+Level 8 MLOps CI
+
+RUNNER
+ubuntu-latest
+
+PYTHON
+3.12
+
+TRIGGERS
+push/main
+pull_request/main
+
+MLOPS CONFIGURATION
+MLproject
+dvc.yaml
+params.yaml
+
+APPLICATION SOURCE
+api/app.py
+app/__init__.py
+app/config.py
+app/routes.py
+
+AUTOMATED TEST SUITE
+tests/test_flask_api.py
+
+PYTEST RESULT
+PASS
+
+CI COMMANDS
+PASS — pip upgrade
+PASS — requirements installation
+PASS — pytest execution
+
+GITHUB ACTIONS
+PASS — actions/checkout@v4
+PASS — actions/setup-python@v5
+
+FINAL STATUS
+PASS — Local CI workflow simulation completed successfully
+PASS — MLOps configuration validated
+PASS — Python source validated
+PASS — Automated pytest suite validated
+PASS — CI command architecture validated
+PASS — GitHub Actions architecture validated

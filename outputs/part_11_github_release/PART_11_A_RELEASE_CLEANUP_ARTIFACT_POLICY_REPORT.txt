@@ -1,0 +1,80 @@
+LEVEL 8 — MLOps Project
+PART 11 — GitHub Release & Production Repository Finalization
+PART 11-A — Master Release Cleanup & Artifact Policy Inspection
+==============================================================================
+Generated → 2026-08-24T03:32:38.464148
+Project Root → /content/drive/MyDrive/Colab Notebooks/ML my Projects/Level_8_MLOps_Project
+Branch → main
+HEAD → dde358f6ed704738b58cc6b7c47c474037c6b522
+
+WORKING TREE
+------------------------------------------------------------------------------
+Modified → 3
+Deleted → 1
+Added → 0
+Untracked → 69
+
+BACKUP CANDIDATES
+------------------------------------------------------------------------------
+Dockerfile.pre_flask_alignment_backup → UNTRACKED
+app/routes.py.recovery_backup → UNTRACKED
+requirements.txt.pre_gunicorn_backup → UNTRACKED
+src/pipelines/train.py.pre_target_encoding_fix_backup → UNTRACKED
+src/pipelines/train.py.step_8_d_backup → UNTRACKED
+src/pipelines/train.py.step_8_e_label_fix_backup → UNTRACKED
+src/pipelines/train.py.step_8_e_skops_serialization_backup → UNTRACKED
+src/pipelines/train.py.step_8_e_skops_serialization_fix_backup → UNTRACKED
+src/pipelines/train.py.step_8_e_target_encoding_backup → UNTRACKED
+src/pipelines/train.py.step_8_j_mlflow_logging_repair_backup_20260823_045838 → UNTRACKED
+
+PRODUCTION MODEL
+------------------------------------------------------------------------------
+models/production_classifier/model.skops
+models/production_classifier/MLmodel
+models/production_classifier/conda.yaml
+models/production_classifier/requirements.txt
+models/production_classifier/python_env.yaml
+models/production_classifier/training_metadata.json
+
+DVC DATASET
+------------------------------------------------------------------------------
+Dataset exists → True
+DVC pointer exists → True
+
+MLFLOW TRACKING
+------------------------------------------------------------------------------
+Files → 26
+Total size MB → 1.8381
+
+VALIDATION EVIDENCE
+------------------------------------------------------------------------------
+Files → 4
+
+TRAINING RECOVERY ARCHIVE
+------------------------------------------------------------------------------
+Files → 21
+
+LARGE FILES
+------------------------------------------------------------------------------
+
+RELEASE POLICY
+------------------------------------------------------------------------------
+TRACK → 18
+IGNORE → 0
+REMOVE → 10
+REVIEW → 7
+
+FINAL STATUS
+------------------------------------------------------------------------------
+NOT_READY
+
+WARNINGS
+------------------------------------------------------------------------------
+- Production model artifact requires release-policy confirmation
+- Local MLflow tracking artifacts require release-policy confirmation
+- Training recovery archive requires explicit release policy
+- .gitignore may need pattern: *.pyc
+
+FAILURES
+------------------------------------------------------------------------------
+None

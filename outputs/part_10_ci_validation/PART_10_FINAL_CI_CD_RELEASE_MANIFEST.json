@@ -1,0 +1,33 @@
+{
+  "project": "Level 8 \u2014 MLOps Project",
+  "part": "Part 10",
+  "component": "GitHub Actions CI/CD",
+  "status": "PASS",
+  "workflow": {
+    "path": ".github/workflows/ci.yml",
+    "sha256": "e05b607af7b048c183093de3880a955a6b2ab8c47196ad7106f9a0e450ae7966"
+  },
+  "local_validation": {
+    "pytest": "PASS",
+    "coverage": "PASS",
+    "dvc_configuration": "PASS",
+    "docker_configuration": "PASS"
+  },
+  "github_actions": {
+    "workflow_configuration_validated": true,
+    "actual_hosted_run_verified": false
+  },
+  "controls": {
+    "model_retraining": false,
+    "model_modification": false,
+    "dataset_modification": false,
+    "dvc_reproduction": false,
+    "docker_build": false,
+    "docker_container_start": false,
+    "git_commit": false,
+    "git_push": false,
+    "git_pull": false,
+    "workflow_modification": false,
+    "mlflow_registry_changes": false
+  }
+}

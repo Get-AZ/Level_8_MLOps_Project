@@ -1,0 +1,70 @@
+{
+  "control": {
+    "alias_change": false,
+    "dataset_modification": false,
+    "docker_build": false,
+    "dvc_reproduction": false,
+    "git_commit": false,
+    "git_push": false,
+    "mlflow_registry_mutation": false,
+    "model_modification": false,
+    "model_registration": false,
+    "model_retraining": false,
+    "model_version_creation": false
+  },
+  "coverage": {
+    "coverage_percent": 19.19
+  },
+  "cross_component_consistency": "PASS",
+  "infrastructure": {
+    "ci_cd": "READY",
+    "docker": "READY",
+    "dvc": "READY",
+    "git": "READY"
+  },
+  "master_validations": {
+    "9-A": "PASS",
+    "9-B": "PASS",
+    "9-C": "PASS",
+    "9-D": "PASS",
+    "9-E": "PASS",
+    "9-F": "PASS"
+  },
+  "mlflow": {
+    "alias": "production",
+    "dataset_sha256": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0",
+    "registered_model": "Level_8_Production_Classifier",
+    "run_id": "8a8a0bdd22db4ed0a1afaf48187a03f8",
+    "version": "1"
+  },
+  "production": {
+    "dataset_path": "data/processed/training_data.csv",
+    "dataset_sha256": "b44507c26634736d4a0619ec2d7c4b6ff56a2c63cbeb5176d3134e7b25e416f0",
+    "model_path": "models/production_classifier/model.skops",
+    "model_sha256": "bef31cf5de9ab811d0482764da0c232cbd0fced4a18d8e0fe64c6800583582f4",
+    "training_metadata_path": "models/production_classifier/training_metadata.json",
+    "training_metadata_sha256": "32485fb6adfc5c5db3abe895de550f9db98f294f90847f24008039c2122314bb"
+  },
+  "release": {
+    "checkpoint": "9-G",
+    "level": "Level 8 \u2014 MLOps Project",
+    "part": "Part 9",
+    "status": "RELEASE_READY",
+    "validation_only": true
+  },
+  "release_readiness": {
+    "coverage_evidence": "VERIFIED",
+    "dataset_identity": "VERIFIED",
+    "end_to_end_consistency": "VERIFIED",
+    "infrastructure": "VERIFIED",
+    "mlflow_lineage": "VERIFIED",
+    "part_9": "READY",
+    "production_identity": "VERIFIED",
+    "test_evidence": "VERIFIED"
+  },
+  "testing": {
+    "success_rate_percent": 100.0,
+    "tests_failed": 0,
+    "tests_passed": 39
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "backup_scan": {
+    "count": 0,
+    "remaining_backup_like_files": []
+  },
+  "classification": {
+    "approve_for_staging": [
+      {
+        "path": "gitignore",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": "M .gitignore"
+      },
+      {
+        "path": "Dockerfile",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": " M Dockerfile"
+      },
+      {
+        "path": "requirements.txt",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": " M requirements.txt"
+      },
+      {
+        "path": ".dockerignore",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": "?? .dockerignore"
+      },
+      {
+        "path": ".github/workflows/ci.yml",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": "?? .github/workflows/ci.yml"
+      },
+      {
+        "path": "api/app.py",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": "?? api/app.py"
+      },
+      {
+        "path": "app/",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": "?? app/"
+      },
+      {
+        "path": "deployment/",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": "?? deployment/"
+      },
+      {
+        "path": "dvc.lock",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": "?? dvc.lock"
+      },
+      {
+        "path": "outputs/",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": "?? outputs/"
+      },
+      {
+        "path": "src/__init__.py",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": "?? src/__init__.py"
+      },
+      {
+        "path": "src/pipelines/__init__.py",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": "?? src/pipelines/__init__.py"
+      },
+      {
+        "path": "src/pipelines/train.py",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": "?? src/pipelines/train.py"
+      },
+      {
+        "path": "tests/model/test_dataset_integrity.py",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": "?? tests/model/test_dataset_integrity.py"
+      },
+      {
+        "path": "tests/model/test_mlflow_production_alias.py",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": "?? tests/model/test_mlflow_production_alias.py"
+      },
+      {
+        "path": "tests/model/test_production_model.py",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": "?? tests/model/test_production_model.py"
+      },
+      {
+        "path": "tests/model/test_training_metadata.py",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": "?? tests/model/test_training_metadata.py"
+      },
+      {
+        "path": "tests/test_flask_api.py",
+        "reason": "Visible release artifact with no ignore rule",
+        "status": "?? tests/test_flask_api.py"
+      }
+    ],
+    "ignore": [
+      {
+        "path": "models/.gitkeep",
+        "reason": ".gitignore:73:/models\tmodels/.gitkeep",
+        "status": "D  models/.gitkeep"
+      },
+      {
+        "path": "data/processed/training_data.csv.dvc",
+        "reason": ".gitignore:69:!data/processed/*.dvc\tdata/processed/training_data.csv.dvc",
+        "status": "?? data/processed/training_data.csv.dvc"
+      }
+    ],
+    "protected": [],
+    "review": []
+  },
+  "control_check": {
+    "dataset_modification": false,
+    "dvc_data_modification": false,
+    "file_deletion": false,
+    "file_restoration": false,
+    "git_add": false,
+    "git_checkout": false,
+    "git_commit": false,
+    "git_pull": false,
+    "git_push": false,
+    "git_reset": false,
+    "gitignore_modification": false,
+    "mlflow_registry_modification": false,
+    "model_modification": false
+  },
+  "dataset_policy": {
+    "dataset_exists": true,
+    "dataset_ignored": true,
+    "dataset_tracked": false,
+    "dvc_pointer_exists": true,
+    "dvc_pointer_ignored": true,
+    "dvc_pointer_tracked": false,
+    "policy_pass": false
+  },
+  "decision": {
+    "failures": [
+      "Dataset/DVC pointer policy is not satisfied",
+      "Production model artifacts are unintentionally ignored"
+    ],
+    "status": "NOT_READY_FOR_GIT_ADD"
+  },
+  "git": {
+    "branch": "main",
+    "head": "dde358f6ed704738b58cc6b7c47c474037c6b522",
+    "remote_configuration": "origin\tgit@github.com:Get-AZ/Level_8_MLOps_Project.git (fetch)\norigin\tgit@github.com:Get-AZ/Level_8_MLOps_Project.git (push)",
+    "status_entries": [
+      "M .gitignore",
+      " M Dockerfile",
+      "D  models/.gitkeep",
+      " M requirements.txt",
+      "?? .dockerignore",
+      "?? .github/workflows/ci.yml",
+      "?? api/app.py",
+      "?? app/",
+      "?? data/processed/training_data.csv.dvc",
+      "?? deployment/",
+      "?? dvc.lock",
+      "?? outputs/",
+      "?? src/__init__.py",
+      "?? src/pipelines/__init__.py",
+      "?? src/pipelines/train.py",
+      "?? tests/model/test_dataset_integrity.py",
+      "?? tests/model/test_mlflow_production_alias.py",
+      "?? tests/model/test_production_model.py",
+      "?? tests/model/test_training_metadata.py",
+      "?? tests/test_flask_api.py"
+    ]
+  },
+  "gitignore": {
+    "exists": true,
+    "sha256": "aa71bd3faf88357edf833a8903afe89ab93d120e3bdfc55e000fc9c0acdd0bbb"
+  },
+  "ignore_tests": {
+    "data/processed/training_data.csv": {
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:90:data/processed/training_data.csv\tdata/processed/training_data.csv",
+      "tracked": false
+    },
+    "data/processed/training_data.csv.dvc": {
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:69:!data/processed/*.dvc\tdata/processed/training_data.csv.dvc",
+      "tracked": false
+    },
+    "mlflow_tracking/": {
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:86:mlflow_tracking/\tmlflow_tracking/",
+      "tracked": false
+    },
+    "models/production_classifier/MLmodel": {
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:73:/models\tmodels/production_classifier/MLmodel",
+      "tracked": false
+    },
+    "models/production_classifier/model.skops": {
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:73:/models\tmodels/production_classifier/model.skops",
+      "tracked": false
+    },
+    "outputs/training_recovery_archive/": {
+      "exists": true,
+      "ignored": true,
+      "rule": ".gitignore:88:outputs/training_recovery_archive/\toutputs/training_recovery_archive/",
+      "tracked": false
+    }
+  },
+  "inspection_only": true,
+  "local_state_policy": {
+    "mlflow_tracking_ignored": true,
+    "recovery_archive_ignored": true
+  },
+  "part": "PART 11",
+  "production_model": {
+    "models/production_classifier/MLmodel": {
+      "exists": true,
+      "ignore_rule": ".gitignore:73:/models\tmodels/production_classifier/MLmodel",
+      "ignored": true,
+      "sha256": "8f2074a2e9ffd8bae340f3391522ea391afdda6f4e0c846d44118400bc92866d",
+      "tracked": false
+    },
+    "models/production_classifier/conda.yaml": {
+      "exists": true,
+      "ignore_rule": ".gitignore:73:/models\tmodels/production_classifier/conda.yaml",
+      "ignored": true,
+      "sha256": "9713e624cd58e7b3b2032bc3c0923d186da712f7edad4428a89ada32d69860f7",
+      "tracked": false
+    },
+    "models/production_classifier/model.skops": {
+      "exists": true,
+      "ignore_rule": ".gitignore:73:/models\tmodels/production_classifier/model.skops",
+      "ignored": true,
+      "sha256": "bef31cf5de9ab811d0482764da0c232cbd0fced4a18d8e0fe64c6800583582f4",
+      "tracked": false
+    },
+    "models/production_classifier/python_env.yaml": {
+      "exists": true,
+      "ignore_rule": ".gitignore:73:/models\tmodels/production_classifier/python_env.yaml",
+      "ignored": true,
+      "sha256": "2284be3a84ef9bbfcbe7d34d79a1133ef946999251c76be159ed150acef34572",
+      "tracked": false
+    },
+    "models/production_classifier/requirements.txt": {
+      "exists": true,
+      "ignore_rule": ".gitignore:73:/models\tmodels/production_classifier/requirements.txt",
+      "ignored": true,
+      "sha256": "e9e9c63afe1bf9da895befc81dfb082825e3cc7202e627a2fdace29f1cd29e03",
+      "tracked": false
+    },
+    "models/production_classifier/training_metadata.json": {
+      "exists": true,
+      "ignore_rule": ".gitignore:73:/models\tmodels/production_classifier/training_metadata.json",
+      "ignored": true,
+      "sha256": "32485fb6adfc5c5db3abe895de550f9db98f294f90847f24008039c2122314bb",
+      "tracked": false
+    }
+  },
+  "production_model_hash_manifest": {
+    "models/production_classifier/MLmodel": "8f2074a2e9ffd8bae340f3391522ea391afdda6f4e0c846d44118400bc92866d",
+    "models/production_classifier/conda.yaml": "9713e624cd58e7b3b2032bc3c0923d186da712f7edad4428a89ada32d69860f7",
+    "models/production_classifier/model.skops": "bef31cf5de9ab811d0482764da0c232cbd0fced4a18d8e0fe64c6800583582f4",
+    "models/production_classifier/python_env.yaml": "2284be3a84ef9bbfcbe7d34d79a1133ef946999251c76be159ed150acef34572",
+    "models/production_classifier/requirements.txt": "e9e9c63afe1bf9da895befc81dfb082825e3cc7202e627a2fdace29f1cd29e03",
+    "models/production_classifier/training_metadata.json": "32485fb6adfc5c5db3abe895de550f9db98f294f90847f24008039c2122314bb"
+  },
+  "project": "Level 8 \u2014 Production MLOps Machine Learning System",
+  "project_root": "/content/drive/MyDrive/Colab Notebooks/ML my Projects/Level_8_MLOps_Project",
+  "proposed_staging": {
+    "count": 18,
+    "files": [
+      ".dockerignore",
+      ".github/workflows/ci.yml",
+      "Dockerfile",
+      "api/app.py",
+      "app/",
+      "deployment/",
+      "dvc.lock",
+      "gitignore",
+      "outputs/",
+      "requirements.txt",
+      "src/__init__.py",
+      "src/pipelines/__init__.py",
+      "src/pipelines/train.py",
+      "tests/model/test_dataset_integrity.py",
+      "tests/model/test_mlflow_production_alias.py",
+      "tests/model/test_production_model.py",
+      "tests/model/test_training_metadata.py",
+      "tests/test_flask_api.py"
+    ]
+  },
+  "required_release_directories": {
+    ".github": true,
+    "api": true,
+    "app": true,
+    "data": true,
+    "deployment": true,
+    "src": true,
+    "tests": true
+  },
+  "required_release_files": {
+    ".dockerignore": true,
+    ".env.example": true,
+    ".github/workflows/ci.yml": true,
+    ".gitignore": true,
+    "Dockerfile": true,
+    "LICENSE": true,
+    "MLproject": true,
+    "README.md": true,
+    "docker-compose.yml": true,
+    "dvc.lock": true,
+    "dvc.yaml": true,
+    "params.yaml": true,
+    "requirements.txt": true
+  },
+  "step": "PART 11-C",
+  "timestamp_utc": "2026-08-24T03:48:47.127523+00:00",
+  "title": "MASTER FINAL GIT STAGING REVIEW",
+  "validation_evidence": {
+    "outputs/validation/PART_9_FINAL_RELEASE_MANIFEST.json": true,
+    "outputs/validation/coverage_validation_manifest.json": true,
+    "outputs/validation/step_9_f_end_to_end_validation_manifest.json": true,
+    "outputs/validation/test_coverage_validation_summary.json": true
+  }
+}

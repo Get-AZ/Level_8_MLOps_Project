@@ -9,56 +9,126 @@ __pycache__/
 venv/
 env/
 ENV/
-
 # Environment variables and secrets
 .env
-.env.*
+.env.local
+.env.development
+.env.production
+.env.test
+.env.staging
 !.env.example
 *.pem
 *.key
-
 # Jupyter
 .ipynb_checkpoints/
-
 # MLflow
 mlruns/
 mlartifacts/
-
 # Logs
 *.log
-
 # Testing
 .pytest_cache/
 .coverage
 htmlcov/
-
 # Build artifacts
 build/
 dist/
 *.egg-info/
-
 # Model artifacts
+*.skops
 *.h5
 *.hdf5
 *.keras
 *.joblib
 *.pkl
 *.pickle
-
 # Data
 data/raw/*
-data/processed/*
 data/external/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
 !data/external/.gitkeep
-
 # Operating system
 .DS_Store
 Thumbs.db
-
 # Temporary files
 *.tmp
 *.temp
 *.swp
 outputs/runtime_validation/
+
+# DVC metadata must remain Git-visible
+
+# DVC metadata — Git-visible
+
+# DVC metadata — Git-visible
+
+# DVC-managed processed data
+
+# DVC-managed processed data
+data/processed/*.csv
+!data/processed/*.dvc
+
+# DVC-managed model outputs
+models/
+
+# Production model release artifacts must remain Git-visible
+!models/
+!models/production_classifier/
+!models/production_classifier/model.skops
+!models/production_classifier/MLmodel
+!models/production_classifier/conda.yaml
+!models/production_classifier/requirements.txt
+!models/production_classifier/python_env.yaml
+!models/production_classifier/training_metadata.json
+
+# ============================================================================
+# LEVEL 8 — MLOps Production Repository Release Policy
+# ============================================================================
+# Python runtime/cache artifacts
+# Test/runtime caches
+coverage.xml
+# Notebook runtime artifacts
+# Local environment / secrets
+.env.*
+# Local logs
+# Local MLflow tracking state
+mlflow_tracking/
+# Local/recovery training archives
+outputs/training_recovery_archive/
+# Local processed dataset managed through DVC
+data/processed/training_data.csv
+# OS/editor artifacts
+
+# ============================================================================
+# LEVEL 8 — MLOps Production Repository Release Exceptions
+# ============================================================================
+#
+# models/ is broadly ignored.
+# Only the production release directory and its explicit release artifacts
+# are Git-visible.
+#
+# Parent directories must be unignored first because Git cannot re-include
+# a file beneath an ignored parent directory.
+#
+!models/
+!models/production_classifier/
+!models/production_classifier/model.skops
+!models/production_classifier/MLmodel
+!models/production_classifier/conda.yaml
+!models/production_classifier/requirements.txt
+!models/production_classifier/python_env.yaml
+!models/production_classifier/training_metadata.json
+
+# Keep DVC-managed processed datasets ignored.
+data/processed/*.csv
+!data/processed/*.dvc
+
+# Local MLflow tracking state remains ignored.
+mlflow_tracking/
+
+# Local/recovery training archives remain ignored.
+outputs/training_recovery_archive/
+
+# Non-production model metadata
+models/training_metadata.json
