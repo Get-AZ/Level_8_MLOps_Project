@@ -1,3 +1,5 @@
+![Level 8 Production MLOps](./Level%208.png?raw=true)
+
 # Level 8 — Production MLOps Machine Learning System
 
 ## Project ID
