@@ -2,6 +2,29 @@
 
 # Level 8 — Production MLOps Machine Learning System
 
+## System Architecture
+
+```mermaid
+flowchart TD
+  N1["Versioned data"]
+  N2["Validate and prepare"]
+  N3["Train and evaluate"]
+  N4["Model artifact"]
+  N5["API container"]
+  N6["MLflow tracking"]
+  N7["CI tests"]
+  N8["Deployment and monitoring"]
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N4 --> N5
+  N3 --> N6
+  N5 --> N7
+  N7 --> N8
+```
+
+This diagram follows the documented MLOps lifecycle, including the intended deployment and monitoring stages.
+
 ## Project ID
 
 Level_8_MLOps_Project
