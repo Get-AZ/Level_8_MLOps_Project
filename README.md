@@ -8,24 +8,7 @@ The Dockerized Flask service exposes a health check and a prediction endpoint co
 
 ## System architecture
 
-```mermaid
-flowchart TD
-  N1["`**Restore the tracked Bank Marketing data**
-DVC identifies the processed training CSV, and params.yaml specifies the split settings.`"]
-  N2["`**Fit and evaluate the classification pipeline**
-The pipeline fits preprocessing and logistic regression on training rows and measures performance on validation and test rows.`"]
-  N3["`**Save the model and log the experiment**
-The pipeline writes model files and metadata and records the run and metrics in MLflow.`"]
-  N4["`**Start the containerized Flask service**
-Docker Compose runs the Flask application through Gunicorn.`"]
-  N5["`**Check the service or request a prediction**
-GET /health reports service status. POST /predict returns HTTP 503 until inference is connected.`"]
-  N6["`**Run repository checks in GitHub Actions**
-On pushes and pull requests targeting main, CI validates configuration and Python source and runs pytest.`"]
-  N1 --> N2
-  N2 --> N3
-  N4 --> N5
-```
+![Level 8 MLOps Project system architecture](docs/readme-system-architecture.svg)
 
 The training stage fits numeric imputation and scaling, categorical imputation and one-hot encoding, and a logistic regression classifier. The Docker service exposes a health check and a prediction contract. Connecting the saved model to the Flask service is still pending.
 
