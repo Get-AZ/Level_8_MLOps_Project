@@ -116,5 +116,9 @@ jobs:
           print("Python source validation completed.")
           PY
 
-      - name: Run pytest
-        run: python -m pytest tests/ -v
+      - name: Run tests available in a clean checkout
+        # Run the two artifact-backed suites locally with the original CSV and MLflow database.
+        run: >-
+          python -m pytest tests/ -v
+          --ignore=tests/model/test_dataset_integrity.py
+          --ignore=tests/model/test_mlflow_production_alias.py
