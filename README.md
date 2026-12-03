@@ -10,23 +10,34 @@ The Dockerized Flask service exposes a health check and a prediction endpoint co
 
 ```mermaid
 flowchart TD
-    subgraph Training
-        Data["DVC-tracked training CSV"] --> Train["Preprocess, train, and evaluate"]
-        Params["Training parameters"] --> Train
-        Train --> Model["Saved model and training metadata"]
-        Train --> Track["MLflow run and metrics"]
-    end
-
-    subgraph Serving
-        Docker["Docker Compose"] --> API["Flask and Gunicorn"]
-        API --> Health["GET /health"]
-        API --> Predict["POST /predict returns 503"]
-    end
-
-    subgraph Validation
-        CI["GitHub Actions"] --> Checks["Configuration checks and pytest"]
-    end
+  N1["Restore the DVC-tracked Bank Marketing CSV"]
+  N2["Split rows into stratified training, validation, and test sets"]
+  N3["Fit preprocessing and logistic regression on training rows"]
+  N4["Score validation and test rows"]
+  N5["Read split settings from params.yaml"]
+  N6["Save the model and training metadata"]
+  N7["Record the dataset fingerprint, metrics, and model in MLflow"]
+  N8["Build and start the Docker Compose service"]
+  N9["Run the Flask API with Gunicorn"]
+  N10["Report service status through GET /health"]
+  N11["Return HTTP 503 from POST /predict"]
+  N12["Trigger GitHub Actions on a push or pull request"]
+  N13["Validate project configuration and Python source"]
+  N14["Run pytest"]
+  N1 --> N2
+  N2 --> N3
+  N3 --> N4
+  N5 --> N2
+  N4 --> N6
+  N4 --> N7
+  N8 --> N9
+  N9 --> N10
+  N9 --> N11
+  N12 --> N13
+  N13 --> N14
 ```
+
+The training stage fits numeric imputation and scaling, categorical imputation and one-hot encoding, and a logistic regression classifier. The Docker service exposes a health check and a prediction contract. Connecting the saved model to the Flask service is still pending.
 
 ## Docker quick start
 
