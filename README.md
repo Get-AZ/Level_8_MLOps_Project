@@ -1,85 +1,83 @@
-![Level 8 Production MLOps](./Level%208.png?raw=true)
+![Level 8 MLOps project cover](./Level%208.png?raw=true)
 
-# Level 8 — Production MLOps Machine Learning System
+# Level 8 — Bank Marketing MLOps Pipeline
 
-## System Architecture
+This project trains a binary classifier on the UCI Bank Marketing dataset to predict whether a client subscribes to a term deposit. DVC tracks the processed dataset and training stage. The scikit-learn pipeline preprocesses numeric and categorical features and fits a logistic regression model. MLflow records the run, dataset fingerprint, evaluation metrics, and model.
+
+The Dockerized Flask service exposes a health check and a prediction endpoint contract. Model loading and inference are pending.
+
+## System architecture
 
 ```mermaid
 flowchart TD
-  N1["Versioned data"]
-  N2["Validate and prepare"]
-  N3["Train and evaluate"]
-  N4["Model artifact"]
-  N5["API container"]
-  N6["MLflow tracking"]
-  N7["CI tests"]
-  N8["Deployment and monitoring"]
-  N1 --> N2
-  N2 --> N3
-  N3 --> N4
-  N4 --> N5
-  N3 --> N6
-  N5 --> N7
-  N7 --> N8
+    subgraph Training
+        Data["DVC-tracked training CSV"] --> Train["Preprocess, train, and evaluate"]
+        Params["Training parameters"] --> Train
+        Train --> Model["Saved model and training metadata"]
+        Train --> Track["MLflow run and metrics"]
+    end
+
+    subgraph Serving
+        Docker["Docker Compose"] --> API["Flask and Gunicorn"]
+        API --> Health["GET /health"]
+        API --> Predict["POST /predict returns 503"]
+    end
+
+    subgraph Validation
+        CI["GitHub Actions"] --> Checks["Configuration checks and pytest"]
+    end
 ```
 
-This diagram follows the documented MLOps lifecycle, including the intended deployment and monitoring stages.
+## Docker quick start
 
-## Project ID
+With Docker and Docker Compose installed, run these commands from a terminal:
 
-Level_8_MLOps_Project
+```bash
+git clone https://github.com/Get-AZ/Level_8_MLOps_Project.git
+cd Level_8_MLOps_Project
+docker compose up --build
+```
 
-## Overview
+In a second terminal, check the API:
 
-This project demonstrates an end-to-end production-oriented
-Machine Learning Operations (MLOps) lifecycle.
+```bash
+curl http://localhost:8000/health
+curl -i -X POST http://localhost:8000/predict
+```
 
-The system integrates data versioning, experiment tracking,
-model management, API serving, containerization, automated
-testing, CI/CD, deployment, and monitoring.
+On Windows PowerShell, use `curl.exe` for these requests.
 
-## Technology Stack
+| Endpoint | Expected behavior |
+| --- | --- |
+| `GET /health` | HTTP 200 with `status: ok`, `model_available: false`, and `prediction_ready: false`. |
+| `POST /predict` | HTTP 503 with `status: deferred`. |
 
-- Python
-- pandas
-- NumPy
-- scikit-learn
-- FastAPI
-- Uvicorn
-- Flask
-- Pydantic
-- MLflow
-- DVC
-- pytest
-- Docker
-- Git
-- GitHub
-- GitHub Actions
+Run `docker compose down` from the repository directory to stop the service. The container configuration is in [docker-compose.yml](docker-compose.yml) and [Dockerfile](Dockerfile).
 
-## MLOps Lifecycle
+## Training and evaluation
 
-1. Data Collection
-2. Data Versioning
-3. Data Validation
-4. Data Preprocessing
-5. Feature Engineering
-6. Model Training
-7. Experiment Tracking
-8. Model Evaluation
-9. Model Versioning
-10. API Deployment
-11. Containerization
-12. Automated Testing
-13. CI/CD Automation
-14. Production Deployment
-15. Model Monitoring
-16. System Monitoring
-17. Retraining
+Use Python 3.12 and install the dependencies with `python -m pip install -r requirements.txt`.
 
-## Project Status
+1. Restore the processed dataset to `data/processed/training_data.csv`. The repository includes a [DVC pointer](data/processed/training_data.csv.dvc), and the [committed DVC configuration](.dvc/config) has no remote. A fresh clone needs access to the original DVC cache or a configured remote containing the tracked file. With that access, restore the file with `dvc checkout data/processed/training_data.csv.dvc` from the local cache or `dvc pull data/processed/training_data.csv.dvc` from the remote.
+2. From the repository root, create the MLflow tracking directory and experiment once. The training script expects the experiment in `mlflow_tracking/mlflow.db`.
 
-MLOps project foundation and environment setup are in progress.
+   ```bash
+   python -c "from pathlib import Path; Path('mlflow_tracking').mkdir(exist_ok=True)"
+   mlflow experiments create --experiment-name Level_8_MLOps --tracking-uri sqlite:///mlflow_tracking/mlflow.db
+   ```
+
+3. Run the [DVC training stage](dvc.yaml) with `dvc repro train`. The pipeline uses stratified train, validation, and test splits. Split sizes and the split seed are defined in [params.yaml](params.yaml).
+4. Read `models/training_metadata.json` or examine the MLflow run for validation and test accuracy, precision, recall, F1, and ROC-AUC. The training code also saves a model under `models/production_classifier/`.
+
+## Project status
+
+| Component | Status on `main` |
+| --- | --- |
+| Training and tracking | DVC training stage, scikit-learn preprocessing and classification, dataset fingerprinting, and MLflow metrics and model logging. [Training code](src/pipelines/train.py) |
+| Containerized API | Flask runs through Gunicorn. The service health check is available and model inference is pending. [API routes](app/routes.py) |
+| Continuous integration | GitHub Actions checks configuration and Python source and runs pytest on pushes and pull requests targeting `main`. [CI workflow](.github/workflows/ci.yml) |
+| Production operations | Live deployment, operational monitoring, and automated retraining are outside the workflow documented here. |
 
 ## License
 
-MIT License
+[MIT](LICENSE)
