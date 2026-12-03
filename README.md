@@ -10,31 +10,21 @@ The Dockerized Flask service exposes a health check and a prediction endpoint co
 
 ```mermaid
 flowchart TD
-  N1["Restore the DVC-tracked Bank Marketing CSV"]
-  N2["Split rows into stratified training, validation, and test sets"]
-  N3["Fit preprocessing and logistic regression on training rows"]
-  N4["Score validation and test rows"]
-  N5["Read split settings from params.yaml"]
-  N6["Save the model and training metadata"]
-  N7["Record the dataset fingerprint, metrics, and model in MLflow"]
-  N8["Build and start the Docker Compose service"]
-  N9["Run the Flask API with Gunicorn"]
-  N10["Report service status through GET /health"]
-  N11["Return HTTP 503 from POST /predict"]
-  N12["Trigger GitHub Actions on a push or pull request"]
-  N13["Validate project configuration and Python source"]
-  N14["Run pytest"]
+  N1["`**Restore the tracked Bank Marketing data**
+DVC identifies the processed training CSV, and params.yaml specifies the split settings.`"]
+  N2["`**Fit and evaluate the classification pipeline**
+The pipeline fits preprocessing and logistic regression on training rows and measures performance on validation and test rows.`"]
+  N3["`**Save the model and log the experiment**
+The pipeline writes model files and metadata and records the run and metrics in MLflow.`"]
+  N4["`**Start the containerized Flask service**
+Docker Compose runs the Flask application through Gunicorn.`"]
+  N5["`**Check the service or request a prediction**
+GET /health reports service status. POST /predict returns HTTP 503 until inference is connected.`"]
+  N6["`**Run repository checks in GitHub Actions**
+On pushes and pull requests targeting main, CI validates configuration and Python source and runs pytest.`"]
   N1 --> N2
   N2 --> N3
-  N3 --> N4
-  N5 --> N2
-  N4 --> N6
-  N4 --> N7
-  N8 --> N9
-  N9 --> N10
-  N9 --> N11
-  N12 --> N13
-  N13 --> N14
+  N4 --> N5
 ```
 
 The training stage fits numeric imputation and scaling, categorical imputation and one-hot encoding, and a logistic regression classifier. The Docker service exposes a health check and a prediction contract. Connecting the saved model to the Flask service is still pending.
